@@ -1303,10 +1303,12 @@ console.log('14) V4 — Test Series, analysis structure, site overhaul, SEO');
      locs.includes('https://med-setu.netlify.app/terms/') &&
      locs.includes('https://med-setu.netlify.app/disclaimer/'),
     'sitemap: test series + trust pages included');
-  ok(locs.length === 279, `sitemap: exactly 279 URLs (got ${locs.length})`);
+  // 379 since 2026-11-28 (V9): 279 + 100 new blog articles.
+  ok(locs.length === 379, `sitemap: exactly 379 URLs (got ${locs.length})`);
 
   const robots = readFileSync(join(out, 'robots.txt'), 'utf8');
-  ok(robots.includes('OAI-SearchBot') && robots.includes('PerplexityBot') && robots.includes('ClaudeBot'),
+  // Claude-SearchBot + CCBot added 2026-11-28 (V9) — every AI search crawler allowed.
+  ok(robots.includes('OAI-SearchBot') && robots.includes('PerplexityBot') && robots.includes('ClaudeBot') && robots.includes('Claude-SearchBot') && robots.includes('CCBot'),
     'robots: AI search crawlers explicitly allowed');
 
   const headers = readFileSync(join(out, '_headers'), 'utf8');
@@ -1340,9 +1342,10 @@ console.log('15) Blog, short notes & flashcards');
 {
   const blogDir = join(root, 'src/data/blog');
   const blogFiles = readdirSync(blogDir).filter((f) => f.endsWith('.md'));
-  ok(blogFiles.length === 150, `blog: exactly 150 articles (got ${blogFiles.length})`);
+  // 250 since 2026-11-28 (V9): the original 150 + 100 new articles.
+  ok(blogFiles.length === 250, `blog: exactly 250 articles (got ${blogFiles.length})`);
   const blogSlugs = new Set(blogFiles.map((f) => f.replace(/\.md$/, '')));
-  ok(blogSlugs.size === 150, 'blog: slugs unique');
+  ok(blogSlugs.size === 250, 'blog: slugs unique');
 
   const REVISE = ['medicine','surgery','obstetrics-gynaecology','community-medicine','anatomy','physiology','biochemistry','paediatrics','ophthalmology','ent','pathology','microbiology','pharmacology','radiology','forensic-medicine','psychiatry','dermatology','anaesthesia','orthopaedics'];
   let cardTotal = 0;
@@ -1371,8 +1374,11 @@ console.log('15) Blog, short notes & flashcards');
     ok(existsSync(join(out, 'flashcards/medicine/index.html')), 'export: /flashcards/medicine/ exists');
     const sm = readFileSync(join(root, 'public/sitemap.xml'), 'utf8');
     const locs = (sm.match(/<loc>/g) || []).length;
-    ok(locs === 279, `sitemap: 279 URLs (got ${locs})`);
+    ok(locs === 379, `sitemap: 379 URLs (got ${locs})`);
     ok(sm.includes('/notes/medicine/') && sm.includes('/flashcards/medicine/') && sm.includes('/blog/'), 'sitemap: notes, flashcards and blog URLs present');
+    // V9 (2026-11-28): RSS feed exported + IndexNow key file shipped.
+    ok(existsSync(join(out, 'feed.xml')) && readFileSync(join(out, 'feed.xml'), 'utf8').includes('/blog/'), 'export: RSS feed present');
+    ok(existsSync(join(root, 'public', '8c5706240b6c48f654d4197ea7de5b6e.txt')), 'indexnow: key file present in public/');
   }
 }
 

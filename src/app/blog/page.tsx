@@ -7,7 +7,7 @@ import { BLOG_CATEGORIES, formatBlogDate, getAllPosts, readingMinutes } from '..
 export const metadata: Metadata = {
   title: 'Blog — Guides for FMGE & Medical Students — MedSetu',
   description:
-    '150 free guides for FMGE aspirants and medical students — preparation plans, subject strategy, revision science, MBBS abroad and research explained.',
+    '250 free guides for FMGE aspirants and medical students — preparation plans, subject strategy, revision science, MBBS abroad and research explained.',
   alternates: { canonical: '/blog/' },
   openGraph: {
     title: 'MedSetu Blog — Guides for FMGE & Medical Students',

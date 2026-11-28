@@ -2,1397 +2,1518 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://med-setu.netlify.app/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/papers/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subjects/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-11-25</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/about/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/naitik-library/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/contact/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/privacy/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/terms/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/disclaimer/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/paper/dec-2020/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/paper/jun-2021/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/paper/dec-2021/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/paper/jun-2022/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/paper/jan-2023/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/paper/jul-2023/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/paper/jan-2024/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/paper/jun-2024/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/paper/jan-2025/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/paper/jul-2025/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/paper/jan-2026/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/paper/jun-2026/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-1/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-2/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-3/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-4/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-5/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-6/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-7/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-8/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-9/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-10/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-11/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-12/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-13/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-14/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-15/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-16/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-17/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-18/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-19/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-20/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-21/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-22/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-23/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-24/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-25/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-26/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-27/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-28/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-29/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/tests/series-test-30/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/anatomy/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/physiology/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/biochemistry/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/pathology/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/microbiology/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/pharmacology/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/forensic-medicine/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/medicine/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/surgery/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/obstetrics-gynaecology/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/community-medicine/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/paediatrics/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/ophthalmology/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/ent/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/orthopaedics/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/subject/minor-subjects/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/anatomy/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/physiology/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/biochemistry/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/pathology/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/microbiology/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/pharmacology/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/forensic-medicine/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/medicine/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/surgery/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/obstetrics-gynaecology/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/community-medicine/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/paediatrics/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/ophthalmology/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/ent/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/anaesthesia/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/orthopaedics/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/dermatology/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/psychiatry/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/qbank/radiology/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
+    <lastmod>2026-11-25</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/abg-interpretation-basics/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/acid-base-disorders-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/active-recall-study-technique/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/ai-in-drug-discovery/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/ai-in-medicine/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/ai-in-radiology/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/amino-acid-disorders-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/anaemia-classification-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/ananthanarayan-microbiology-guide/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/anki-for-medical-students/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/antibiotics-classification-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/antimicrobial-resistance-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/army-medical-corps-career/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/autonomic-pharmacology-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/bacteriophage-therapy-explained/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/bailey-and-love-surgery-guide/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/bd-chaurasia-anatomy-guide/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/best-books-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/best-books-mbbs-first-year/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/biochemistry-cycles-made-easy/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/blood-pressure-measurement-technique/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/bls-cpr-basics/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/brachial-plexus-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/burns-high-yield-fmge/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/caffeine-and-studying/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/car-t-cell-therapy-explained/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/cardiac-cycle-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/career-options-after-mbbs/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/cataract-high-yield-fmge/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/clinical-examination-basics/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/common-medical-abbreviations/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/comparison-tables-revision-method/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/contraception-high-yield-fmge/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/cranial-nerves-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/crispr-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/ct-scan-basics-for-students/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/developmental-milestones-paediatrics/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/dhingra-ent-guide/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/diabetes-mellitus-high-yield-fmge/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/diet-and-exercise-during-exam-preparation/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/doctor-patient-communication/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/dutta-gynaecology-guide/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/dutta-obstetrics-guide/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/ecg-basics-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/eclampsia-high-yield-obg/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/english-medium-mbbs-abroad/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/epidemiology-formulas-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/evidence-based-medicine-basics/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/exam-hall-attempt-order/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/flashcards-vs-notes-which-is-better/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/flowcharts-for-medical-revision/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/fmge-1-month-study-plan/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-3-month-study-plan/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-30-day-revision-plan/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-6-month-study-plan/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-after-mbbs-abroad/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-attempt-strategy-no-negative-marking/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/fmge-borderline-score-strategy/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/fmge-chapter-wise-priority/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/fmge-clinical-scenario-questions/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-common-mistakes/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/fmge-complete-syllabus-checklist/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-daily-study-timetable/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/fmge-december-vs-june-session/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-documents-required/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-eligibility-and-nmc-rules/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/fmge-elimination-technique/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-exam-day-guide/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-first-attempt-strategy/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-high-yield-subjects/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/fmge-image-based-questions/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-mock-test-strategy/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/fmge-night-before-the-exam/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/fmge-one-liner-revision-strategy/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/fmge-preparation-during-mbbs/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-previous-year-questions/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-repeaters-guide/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/fmge-result-and-what-next/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-self-study-vs-coaching/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/fmge-study-plan-for-working-doctors/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-two-part-exam-strategy/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/fmge-vs-neet-pg/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/forgetting-curve-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/fracture-classification-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/free-study-resources-medical-students/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/ganong-physiology-student-guide/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/gene-therapy-explained/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/general-anaesthesia-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/ghai-paediatrics-guide/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/glaucoma-high-yield-fmge/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/glp1-drugs-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/government-jobs-after-mbbs/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/group-study-vs-self-study/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/gut-microbiome-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/guyton-vs-ganong-physiology/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/handwritten-vs-digital-notes/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/harper-biochemistry-guide/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/harsh-mohan-pathology-guide/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/hepatitis-high-yield-fmge/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/hernia-high-yield-surgery/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/history-taking-basics/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/hospital-administration-after-mbbs/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-clinical-trials-work/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-many-hours-to-study-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-many-times-to-revise/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/how-to-analyse-your-mock-test-score/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-attempt-mcq-exams/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-check-nmc-approved-colleges/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-choose-a-country-for-mbbs/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-choose-a-medical-journal/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-deal-with-failure/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-focus-while-studying/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/how-to-handle-a-tough-paper/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-make-notes-for-medical-exams/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-manage-exam-anxiety/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-prepare-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-read-a-chest-xray/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-read-a-research-paper/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-read-an-ecg/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-read-harrison/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-read-lab-reports/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-revise-anatomy/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/how-to-revise-medicine-in-7-days/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/how-to-revise-microbiology-in-4-days/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/how-to-revise-obg-in-5-days/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/how-to-revise-pathology-in-5-days/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-revise-pharmacology/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/how-to-revise-psm-in-5-days/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/how-to-revise-surgery-in-7-days/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-stop-phone-distraction/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-19-subjects-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-anaesthesia-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-anatomy-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-biochemistry-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-community-medicine-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-dermatology-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-ent-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-forensic-medicine-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-medicine-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-microbiology-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-obg-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-ophthalmology-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-orthopaedics-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-paediatrics-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-pathology-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-pharmacology-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-physiology-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-psychiatry-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-radiology-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-robbins-pathology/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/how-to-study-surgery-for-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/how-to-study-when-tired/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/how-to-use-flashcards-effectively/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/immunisation-schedule-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/immunotherapy-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/ini-cet-explained/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/internship-after-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/iv-cannulation-basics/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/kdt-tripathi-pharmacology-guide/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/khurana-ophthalmology-guide/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/last-minute-revision-notes/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/liquid-biopsy-explained/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/mbbs-abroad-cost-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/mbbs-abroad-guide-indian-students/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/mbbs-abroad-neet-requirement/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/mbbs-abroad-vs-mbbs-india/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/mbbs-in-armenia/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/mbbs-in-bangladesh/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/mbbs-in-china/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/mbbs-in-georgia/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/mbbs-in-kazakhstan/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/mbbs-in-kyrgyzstan/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/mbbs-in-malaysia/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/mbbs-in-nepal/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/mbbs-in-philippines/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/mbbs-in-russia/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/mbbs-in-uzbekistan/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/mbbs-in-vietnam/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/md-ms-vs-practice/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/medical-officer-exams/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/medical-writing-career/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/meta-analysis-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/microbiology-high-yield-organisms/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/mistake-notebook-method/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/mnemonics-for-medical-students/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/monoclonal-antibodies-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/morning-study-vs-night-study/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/mrna-vaccines-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/music-while-studying/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/myocardial-infarction-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/national-health-programmes-india/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/neet-pg-after-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/nephrotic-vs-nephritic-syndrome/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/neuroanatomy-basics/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/nmc-fmgl-regulations-2021-explained/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/normal-vital-signs-ranges/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/one-page-notes-method/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/organoids-explained/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/otitis-media-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/oxygen-therapy-basics/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/park-psm-book-guide/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/pathology-high-yield-topics/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/perfectionism-and-medical-studies/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/pharmacogenomics-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/pharmacology-drug-classifications/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/plab-pathway-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/postpartum-haemorrhage-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/precision-medicine-explained/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/prescription-writing-basics/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/public-health-career-after-mbbs/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/rct-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/reddy-forensic-medicine-guide/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/research-career-for-doctors/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/revision-in-the-last-7-days/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/revision-tracker-how-to-make/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/revision-vs-new-topics-balance/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/robotic-surgery-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/schizophrenia-high-yield-fmge/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/screening-tests-high-yield-psm/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/sembulingam-physiology-guide/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/shanbag-pharmacology-guide/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/shock-types-high-yield/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/skin-lesions-high-yield-dermatology/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/sleep-and-memory/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/spaced-repetition-for-medical-students/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/srb-surgery-manual-guide/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/stages-of-labour-obg/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/state-medical-council-registration/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/staying-motivated-long-preparation/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/stem-cell-therapy-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/stop-comparing-with-other-students/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/stroke-high-yield-fmge/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/study-breaks-science/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/study-burnout-recovery/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/study-environment-setup/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/suturing-basics-for-students/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/teaching-career-after-mbbs/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/telemedicine-in-india/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/time-management-for-medical-students/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/toxicology-high-yield-forensic/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/tuberculosis-high-yield-fmge/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/types-of-vaccines-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/upsc-cms-exam-explained/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/urine-report-interpretation/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/usmle-pathway-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/vitamins-high-yield-biochemistry/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/blog/wearable-health-technology/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/wfme-recognition-explained/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/what-after-fmge/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/blog/why-fmge-pass-rate-is-low/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://med-setu.netlify.app/notes/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.9</priority>
+    <loc>https://med-setu.netlify.app/contact/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/disclaimer/</loc>
+    <lastmod>2026-11-25</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/flashcards/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/medicine/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/medicine/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/surgery/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/surgery/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/obstetrics-gynaecology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/obstetrics-gynaecology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/community-medicine/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/community-medicine/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/anatomy/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/anatomy/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/physiology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/physiology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/biochemistry/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/biochemistry/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/paediatrics/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/paediatrics/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/ophthalmology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/ophthalmology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/ent/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/ent/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/pathology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/pathology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/microbiology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/microbiology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/pharmacology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/pharmacology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/radiology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/radiology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/forensic-medicine/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/forensic-medicine/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/psychiatry/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/psychiatry/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/dermatology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/flashcards/dermatology/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://med-setu.netlify.app/notes/anaesthesia/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
+    <lastmod>2026-11-25</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/flashcards/anaesthesia/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+    <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://med-setu.netlify.app/notes/orthopaedics/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
+    <loc>https://med-setu.netlify.app/flashcards/anatomy/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/biochemistry/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/community-medicine/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/dermatology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/ent/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/forensic-medicine/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/medicine/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/microbiology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/obstetrics-gynaecology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/ophthalmology/</loc>
+    <lastmod>2026-11-25</lastmod>
   </url>
   <url>
     <loc>https://med-setu.netlify.app/flashcards/orthopaedics/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <priority>0.7</priority>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/paediatrics/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/pathology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/pharmacology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/physiology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/psychiatry/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/radiology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/flashcards/surgery/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/naitik-library/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/anaesthesia/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/anatomy/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/biochemistry/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/community-medicine/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/dermatology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/ent/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/forensic-medicine/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/medicine/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/microbiology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/obstetrics-gynaecology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/ophthalmology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/orthopaedics/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/paediatrics/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/pathology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/pharmacology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/physiology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/psychiatry/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/radiology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/notes/surgery/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/paper/dec-2020/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/paper/dec-2021/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/paper/jan-2023/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/paper/jan-2024/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/paper/jan-2025/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/paper/jan-2026/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/paper/jul-2023/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/paper/jul-2025/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/paper/jun-2021/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/paper/jun-2022/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/paper/jun-2024/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/paper/jun-2026/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/papers/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/privacy/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/anaesthesia/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/anatomy/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/biochemistry/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/community-medicine/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/dermatology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/ent/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/forensic-medicine/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/medicine/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/microbiology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/obstetrics-gynaecology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/ophthalmology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/orthopaedics/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/paediatrics/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/pathology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/pharmacology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/physiology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/psychiatry/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/radiology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/qbank/surgery/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/anatomy/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/biochemistry/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/community-medicine/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/ent/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/forensic-medicine/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/medicine/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/microbiology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/minor-subjects/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/obstetrics-gynaecology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/ophthalmology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/orthopaedics/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/paediatrics/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/pathology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/pharmacology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/physiology/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subject/surgery/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/subjects/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/terms/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-1/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-10/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-11/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-12/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-13/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-14/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-15/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-16/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-17/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-18/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-19/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-2/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-20/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-21/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-22/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-23/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-24/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-25/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-26/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-27/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-28/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-29/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-3/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-30/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-4/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-5/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-6/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-7/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-8/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://med-setu.netlify.app/tests/series-test-9/</loc>
+    <lastmod>2026-11-25</lastmod>
   </url>
 </urlset>

@@ -18,7 +18,7 @@ Key facts about the FMGE (per the NBEMS information bulletin): 300 multiple-choi
 
 ## Blog
 
-- [MedSetu Blog](https://med-setu.netlify.app/blog/): 150 free guides for medical students — FMGE preparation strategy, subject-wise study guides, book guides, notes and revision methods, MBBS abroad and colleges, new medical research explained, exam skills and mindset, careers after FMGE/MBBS, and clinical skills.
+- [MedSetu Blog](https://med-setu.netlify.app/blog/): 250 free guides for medical students — FMGE preparation strategy, subject-wise study guides, book guides, notes and revision methods, MBBS abroad and colleges, new medical research explained, exam skills and mindset, careers after FMGE/MBBS, and clinical skills.
 
 ## About
 

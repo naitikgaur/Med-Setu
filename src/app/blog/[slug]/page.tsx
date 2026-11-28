@@ -63,7 +63,13 @@ export default function BlogArticle({ params }: { params: { slug: string } }) {
       mainEntityOfPage: pageUrl,
       keywords: post.keyword,
       articleSection: cat.name,
-      author: { '@type': 'Organization', name: 'Naitik Library', url: 'https://med-setu.netlify.app/naitik-library/' },
+      author: {
+        '@type': 'Person',
+        name: 'Naitik Gaur',
+        jobTitle: 'Founder, Naitik Library',
+        url: 'https://med-setu.netlify.app/about/',
+        worksFor: { '@type': 'Organization', name: 'Naitik Library', url: 'https://med-setu.netlify.app/naitik-library/' },
+      },
       publisher: { '@type': 'Organization', name: 'MedSetu by Naitik Library', url: 'https://med-setu.netlify.app/' },
       inLanguage: 'en-IN',
     },
@@ -76,17 +82,9 @@ export default function BlogArticle({ params }: { params: { slug: string } }) {
         { '@type': 'ListItem', position: 3, name: post.title, item: pageUrl },
       ],
     },
-    ...(post.faqs.length
-      ? [{
-          '@context': 'https://schema.org',
-          '@type': 'FAQPage',
-          mainEntity: post.faqs.map((f) => ({
-            '@type': 'Question',
-            name: f.q,
-            acceptedAnswer: { '@type': 'Answer', text: f.a },
-          })),
-        }]
-      : []),
+    // FAQPage schema removed 2026-11-28: Google retired FAQ rich results
+    // (May 2026) and the schema earns nothing in AI search either. The FAQ
+    // content itself stays visible on the page, where it still helps readers.
   ];
 
   return (
@@ -102,7 +100,7 @@ export default function BlogArticle({ params }: { params: { slug: string } }) {
           </h1>
           <p className="mt-4 text-base leading-relaxed text-inksoft sm:text-lg">{post.excerpt}</p>
           <p className="mt-4 border-b border-line pb-6 text-sm text-inksoft">
-            By Naitik Library · {formatBlogDate(post.datePublished)} · {readingMinutes(post)} min read
+            By Naitik Gaur · Founder, Naitik Library · {formatBlogDate(post.datePublished)} · {readingMinutes(post)} min read
           </p>
 
           <div className="pretty pt-2" dangerouslySetInnerHTML={{ __html: renderMarkdown(post.bodyMd) }} />

@@ -198,7 +198,7 @@ const FEATURES: { title: string; body: string; icon: React.ReactNode; cluster: n
   {
     title: 'Guides that teach the method',
     cluster: 2,
-    body: '150 free guides — preparation strategy, subject methods, books, MBBS abroad, research, careers and clinical skills.',
+    body: '250 free guides — preparation strategy, subject methods, books, MBBS abroad, research, careers and clinical skills.',
     icon: (
       <>
         <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z" />

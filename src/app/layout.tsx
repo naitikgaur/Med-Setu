@@ -37,6 +37,11 @@ export const metadata: Metadata = {
     images: ['/og.png'],
   },
   robots: { index: true, follow: true },
+  alternates: {
+    types: {
+      'application/rss+xml': [{ url: '/feed.xml', title: 'MedSetu Blog — new guides for FMGE students' }],
+    },
+  },
 };
 
 const ORG_JSONLD = {
