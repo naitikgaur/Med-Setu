@@ -842,7 +842,7 @@ console.log('10) Question bank (V3)');
 
   // Landing presents the complete package (server-rendered, descriptions only).
   const homeHtml3 = readFileSync(join(out, 'index.html'), 'utf8');
-  ok(homeHtml3.includes('complete preparation platform for medical students') && homeHtml3.includes('The Question Bank')
+  ok(homeHtml3.includes('Free FMGE preparation') && homeHtml3.includes('The Question Bank')
     && homeHtml3.includes('13,934'), 'landing: preparation platform + question bank + real bank count');
   ok(!/href="\/(paper|subject|qbank)\/[^"]/.test(homeHtml3),
     'landing: still descriptions only — no links into gated content (paper/subject/bank pages)');
@@ -856,8 +856,8 @@ console.log('10) Question bank (V3)');
   ok(chooseSrc.includes('href="/flashcards/"') && chooseSrc.includes('Flashcards'),
     'choose: Flashcards card present (V6)');
   const headerSrc = readFileSync(join(root, 'src', 'components', 'SiteHeader.tsx'), 'utf8');
-  ok(headerSrc.includes('Question Bank') && headerSrc.includes('Complete FMGE Preparation'),
-    'header: Question Bank nav item + preparation tagline');
+  ok(headerSrc.includes('Question Bank') && headerSrc.includes('Learn with Animations'),
+    'header: Question Bank and animation navigation');
   const chromeSrc = readFileSync(join(root, 'src', 'components', 'SiteChrome.tsx'), 'utf8');
   ok(chromeSrc.includes("'/qbank/'") && chromeSrc.includes('MedSetu v7'),
     'footer: Question Bank link + v6 small print');
@@ -1258,7 +1258,7 @@ console.log('14) V4 — Test Series, analysis structure, site overhaul, SEO');
     ok(existsSync(join(out, p)), `v4 routes: out/${p} exists`);
   }
   const homeHtml = readFileSync(join(out, 'index.html'), 'utf8');
-  ok(homeHtml.includes('Test Series') && homeHtml.includes('Prepare every way that works'),
+  ok(homeHtml.includes('Test Series') && homeHtml.includes('Study tools'),
     'home: Test Series mode card present');
   ok(homeHtml.includes('Questions students ask'),
     'home: FAQ section present');
@@ -1303,8 +1303,30 @@ console.log('14) V4 — Test Series, analysis structure, site overhaul, SEO');
      locs.includes('https://med-setu.netlify.app/terms/') &&
      locs.includes('https://med-setu.netlify.app/disclaimer/'),
     'sitemap: test series + trust pages included');
-  // 379 since 2026-11-28 (V9): 279 + 100 new blog articles.
-  ok(locs.length === 379, `sitemap: exactly 379 URLs (got ${locs.length})`);
+  const catalogue = JSON.parse(readFileSync(join(root, 'src/data/animations/lessons.json'), 'utf8'));
+  const subjects = new Set(catalogue.map(({ subject }) => subject));
+  const routes = new Set(['/animations/', ...[...subjects].map((subject) => `/animations/${subject}/`),
+    ...catalogue.map(({ subject, slug }) => `/animations/${subject}/${slug}/`)]);
+  ok(subjects.size === 19 && routes.size === 20 + catalogue.length, 'animations: 19 subjects and unique lesson URLs');
+  for (const subject of subjects) {
+    const notes = JSON.parse(readFileSync(join(root, 'src/data/notes', `${subject}.json`), 'utf8'));
+    const page = readFileSync(join(out, 'notes', subject, 'index.html'), 'utf8');
+    for (const lesson of catalogue.filter((entry) => entry.subject === subject)) {
+      const topic = notes.topics.findIndex(({ title }) => title.toLowerCase().includes(lesson.noteTopic.toLowerCase()));
+      const route = `/animations/${subject}/${lesson.slug}/`;
+      ok(topic >= 0 && page.includes(`href="${route}"`), `notes: chapter links to ${lesson.slug}`);
+      const lessonPage = readFileSync(join(out, route, 'index.html'), 'utf8');
+      ok(lessonPage.includes(`href="/notes/${subject}/#topic-${topic + 1}"`), `animations: ${lesson.slug} links to its notes chapter`);
+    }
+  }
+  ok(new Set(locs).size === locs.length && locs.length === 379 + routes.size,
+    `sitemap: 379 legacy URLs plus ${routes.size} animation URLs (got ${locs.length} total)`);
+  for (const route of routes) {
+    const url = `https://med-setu.netlify.app${route}`;
+    const path = join(out, route.slice(1), 'index.html');
+    ok(locs.includes(url) && existsSync(path) && readFileSync(path, 'utf8').includes(`rel="canonical" href="${url}"`),
+      `animations: ${route} exported, canonical and included in sitemap`);
+  }
 
   const robots = readFileSync(join(out, 'robots.txt'), 'utf8');
   // Claude-SearchBot + CCBot added 2026-11-28 (V9) — every AI search crawler allowed.
@@ -1364,7 +1386,7 @@ console.log('15) Blog, short notes & flashcards');
 
   if (existsSync(join(out, 'index.html'))) {
     const home = readFileSync(join(out, 'index.html'), 'utf8');
-    ok(/complete preparation platform for medical students/i.test(home), 'home: hero uses preparation-platform wording');
+    ok(/Free FMGE preparation/i.test(home), 'home: hero identifies free FMGE preparation');
     ok(!/complete FMGE practice package/i.test(home), 'home: old practice-package wording gone');
     ok(existsSync(join(out, 'blog/index.html')), 'export: /blog/ exists');
     ok(existsSync(join(out, 'notes/index.html')), 'export: /notes/ exists');
@@ -1373,8 +1395,6 @@ console.log('15) Blog, short notes & flashcards');
     ok(/golden points/i.test(medNotes) && /mind map/i.test(medNotes), 'export: medicine notes carry golden points + mind map');
     ok(existsSync(join(out, 'flashcards/medicine/index.html')), 'export: /flashcards/medicine/ exists');
     const sm = readFileSync(join(root, 'public/sitemap.xml'), 'utf8');
-    const locs = (sm.match(/<loc>/g) || []).length;
-    ok(locs === 379, `sitemap: 379 URLs (got ${locs})`);
     ok(sm.includes('/notes/medicine/') && sm.includes('/flashcards/medicine/') && sm.includes('/blog/'), 'sitemap: notes, flashcards and blog URLs present');
     // V9 (2026-11-28): RSS feed exported + IndexNow key file shipped.
     ok(existsSync(join(out, 'feed.xml')) && readFileSync(join(out, 'feed.xml'), 'utf8').includes('/blog/'), 'export: RSS feed present');

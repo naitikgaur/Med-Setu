@@ -24,6 +24,7 @@ export default function QBankGate() {
   const [bookmarks, setBookmarks] = useState(0);
   const [active, setActive] = useState<{ heading: string; mode: string; total: number } | null>(null);
   const [busy, setBusy] = useState('');
+  const [subjectQuery, setSubjectQuery] = useState('');
 
   useEffect(() => {
     setName(getName());
@@ -36,6 +37,8 @@ export default function QBankGate() {
 
   const totalAttempted = Object.values(progress).reduce((a, p) => a + p.attempted, 0);
   const totalCorrect = Object.values(progress).reduce((a, p) => a + p.correct, 0);
+  const term = subjectQuery.trim().toLowerCase();
+  const subjects = QBANK_META.subjects.filter(({ name }) => name.toLowerCase().includes(term));
 
   const startMixed = async () => {
     setBusy('mixed');
@@ -211,12 +214,23 @@ export default function QBankGate() {
       </div>
 
       {/* Subject grid */}
-      <h2 className="mt-8 text-xl font-bold text-ink">Practise by subject</h2>
-      <p className="mt-1 text-sm text-inksoft">
-        Open a subject for its topics, or start a whole-subject set. Counts are the real bank counts.
-      </p>
+      <div className="mt-8 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 className="text-xl font-bold text-ink">Practise by subject</h2>
+          <p className="mt-1 text-sm text-inksoft">Choose a topic or work through a whole-subject set.</p>
+        </div>
+        <div className="w-full sm:w-64">
+          <label htmlFor="qbank-subject-search" className="sr-only">Find a question-bank subject</label>
+          <input id="qbank-subject-search" type="search" placeholder="Find a subject" value={subjectQuery}
+            onChange={(event) => setSubjectQuery(event.target.value)}
+            className="w-full rounded-lg border border-line bg-white px-3 py-2.5 text-sm" />
+        </div>
+      </div>
+      {term && <p role="status" className="mt-2 text-sm text-inksoft">
+        {subjects.length ? `${subjects.length} matching ${subjects.length === 1 ? 'subject' : 'subjects'}` : 'No matching subjects.'}
+      </p>}
       <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {QBANK_META.subjects.map((s) => {
+        {subjects.map((s) => {
           const p = progress[s.slug];
           return (
             <Link

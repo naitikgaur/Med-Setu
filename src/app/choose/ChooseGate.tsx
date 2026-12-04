@@ -21,16 +21,14 @@ export default function ChooseGate() {
     <RequireName>
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-3xl font-bold tracking-tight text-ink">How will you prepare today?</h1>
+          <h1 className="text-3xl font-bold tracking-tight text-ink">Choose a study tool</h1>
           <p className="mt-1.5 text-body2 text-inksoft">
             {name ? (
               <>
-                Hi, <span className="font-semibold text-ink">{name}</span> — practise with tests and
-                the question bank, or revise fast with short notes, mind maps and flashcards. All
-                free, all in the FMGE manner.
+                Hi, <span className="font-semibold text-ink">{name}</span>. Choose what you want to work on today.
               </>
             ) : (
-              'Practise with tests and the question bank, or revise fast with short notes, mind maps and flashcards. All free, all in the FMGE manner.'
+              'Choose what you want to work on today.'
             )}
           </p>
         </div>
@@ -125,6 +123,15 @@ export default function ChooseGate() {
           <span className="mt-auto pt-5 text-body2 font-bold text-med group-hover:underline">
             Revise with Short Notes →
           </span>
+        </Link>
+
+        <Link href="/animations/"
+          className="group flex flex-col rounded-2xl border border-line/70 bg-white p-6 shadow-card transition-colors hover:border-med-line">
+          <h2 className="mt-1.5 text-2xl font-bold tracking-tight text-ink">Learn with Animations</h2>
+          <p className="mt-2 text-body2 leading-relaxed text-inksoft">
+            Explore silent animations, clips and an anatomy model across all 19 subjects.
+          </p>
+          <span className="mt-auto pt-5 text-body2 font-bold text-med group-hover:underline">Browse animations →</span>
         </Link>
 
         <Link

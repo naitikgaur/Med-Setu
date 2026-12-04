@@ -58,12 +58,11 @@ export default function FlashcardsIndex() {
       <main id="content" className="mx-auto w-full max-w-6xl flex-1 px-4 sm:px-6">
         <section className="soft-band mt-8 rounded-[28px] px-6 py-10 shadow-card ring-1 ring-med-line/40 sm:px-10 lg:mt-10 lg:py-12">
           <h1 className="mt-2 max-w-3xl text-4xl text-ink sm:text-h1">
-            FMGE flashcards that make it stick.
+            FMGE flashcards
           </h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-inksoft">
-            {totalCards().toLocaleString('en-IN')} cards, 50 per subject, each one a fact the FMGE
-            has asked before in some form. Flip, recall, sort — and watch the still-learning pile
-            shrink round by round.
+            Practise active recall with {totalCards().toLocaleString('en-IN')} cards.
+            Choose one of 19 subject decks and repeat the cards you’re still learning.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link href="/notes/" className="btn-primary rounded-full px-7 py-3.5 text-body2 font-bold text-white">
@@ -72,21 +71,6 @@ export default function FlashcardsIndex() {
             <Link href="/tests/" className="rounded-full border border-line/80 bg-white px-7 py-3.5 text-body2 font-bold text-med-deep shadow-card transition hover:bg-mist">
               Sit a full grand test
             </Link>
-          </div>
-        </section>
-
-        <section className="mt-12">
-          <article className="rounded-2xl border border-line/70 bg-white p-6 shadow-card sm:p-8">
-            <h2 className="text-h3 text-ink">{WHY[0].title}</h2>
-            <p className="mt-2 max-w-3xl text-body2 leading-relaxed text-inksoft">{WHY[0].body}</p>
-          </article>
-          <div className="mt-4 divide-y divide-line/70 rounded-2xl border border-line/70 bg-white px-6 shadow-card sm:px-8">
-            {WHY.slice(1).map((h) => (
-              <article key={h.title} className="py-5">
-                <h2 className="text-base font-bold text-ink">{h.title}</h2>
-                <p className="mt-1 max-w-3xl text-sm leading-relaxed text-inksoft">{h.body}</p>
-              </article>
-            ))}
           </div>
         </section>
 
@@ -103,7 +87,7 @@ export default function FlashcardsIndex() {
                 <Link
                   key={s.slug}
                   href={`/flashcards/${s.slug}/`}
-                  className="group rounded-2xl border border-line/70 bg-white p-6 shadow-card transition-all duration-200 hover:-translate-y-1 hover:border-med/40 hover:shadow-lift"
+                  className="group rounded-2xl border border-line/70 bg-white p-6 transition-colors hover:border-med/50 hover:bg-mist"
                 >
                   <div className="flex items-start justify-between gap-3">
                     <h3 className="text-subtitle font-bold text-ink group-hover:text-med-deep">{s.name}</h3>
@@ -113,13 +97,25 @@ export default function FlashcardsIndex() {
                   </div>
                   <p className="mt-1.5 text-sm leading-relaxed text-inksoft">{notes ? notes.tagline : s.blurb}</p>
                   <p className="mt-3 text-caption font-semibold tabular-nums text-med-deep">{n} flashcards</p>
-                  <span aria-hidden className="mt-4 block h-1.5 overflow-hidden rounded-full bg-mist">
-                    <span className="block h-full rounded-full bg-gradient-to-r from-med-bright to-med-deep" style={{ width: `${(s.weight / 33) * 100}%` }} />
-                  </span>
                   <p className="mt-3 text-sm font-bold text-med">Start the deck →</p>
                 </Link>
               );
             })}
+          </div>
+        </section>
+
+        <section className="mb-14">
+          <article className="rounded-2xl border border-line/70 bg-white p-6 shadow-card sm:p-8">
+            <h2 className="text-h3 text-ink">{WHY[0].title}</h2>
+            <p className="mt-2 max-w-3xl text-body2 leading-relaxed text-inksoft">{WHY[0].body}</p>
+          </article>
+          <div className="mt-4 divide-y divide-line/70 rounded-2xl border border-line/70 bg-white px-6 shadow-card sm:px-8">
+            {WHY.slice(1).map((h) => (
+              <article key={h.title} className="py-5">
+                <h2 className="text-base font-bold text-ink">{h.title}</h2>
+                <p className="mt-1 max-w-3xl text-sm leading-relaxed text-inksoft">{h.body}</p>
+              </article>
+            ))}
           </div>
         </section>
 

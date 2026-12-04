@@ -247,7 +247,7 @@ export default function AnalysisView({ desc }: { desc: TestDescriptor }) {
         <SiteHeader />
 
         {/* Sticky sub-navigation */}
-        <div className="sticky top-0 z-30 border-b border-line bg-paper/95 backdrop-blur">
+        <nav aria-label="Analysis sections" className="sticky top-0 z-30 border-b border-line bg-paper/95 backdrop-blur">
           <div className="mx-auto flex max-w-6xl items-center gap-1 overflow-x-auto px-4 py-2 [scrollbar-width:none] sm:px-6 [&::-webkit-scrollbar]:hidden">
             {navItems.map(([id, label]) => (
               <a
@@ -260,14 +260,14 @@ export default function AnalysisView({ desc }: { desc: TestDescriptor }) {
             ))}
             <span className="ml-auto hidden shrink-0 items-center gap-2 md:flex">{downloadButtons}</span>
           </div>
-        </div>
+        </nav>
 
-        <main className="mx-auto w-full max-w-6xl px-4 pb-4 sm:px-6">
+        <main id="content" className="mx-auto w-full max-w-6xl px-4 pb-4 sm:px-6">
           <p className="mt-5 text-sm">
             <Link href={desc.backHref} className="font-semibold text-med hover:underline">← {desc.backLabel}</Link>
           </p>
           <p className="mt-1.5 text-body2 font-semibold text-med-deep">
-            👋 Hey {attempt.name}, here is your analysis
+            Attempt analysis for {attempt.name}
           </p>
           <h1 className="mt-1 text-2xl font-bold tracking-tight text-ink sm:text-3xl">
             {desc.heading}

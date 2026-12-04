@@ -51,7 +51,14 @@ for (const p of posts) lastmod.set(`${ORIGIN}/blog/${p.slug}/`, p.dateModified);
 const newestPost = posts.map((p) => p.dateModified).sort().at(-1);
 lastmod.set(`${ORIGIN}/blog/`, newestPost);
 
-const locs = new Set(prevLocs);
+const animationLessons = JSON.parse(readFileSync(join(root, 'src', 'data', 'animations', 'lessons.json'), 'utf8'));
+const locs = new Set(prevLocs.filter((url) => !url.startsWith(`${ORIGIN}/animations/`)));
+locs.add(`${ORIGIN}/animations/`);
+for (const lesson of animationLessons) {
+  const subject = `${ORIGIN}/animations/${lesson.subject}/`;
+  locs.add(subject);
+  locs.add(`${subject}${lesson.slug}/`);
+}
 for (const p of posts) locs.add(`${ORIGIN}/blog/${p.slug}/`);
 
 const urls = [...locs].sort((a, b) => {
@@ -64,7 +71,10 @@ const urls = [...locs].sort((a, b) => {
 const sitemap =
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   urls
-    .map((u) => `  <url>\n    <loc>${u}</loc>\n    <lastmod>${lastmod.get(u) || SITEWIDE_EDIT_DATE}</lastmod>\n  </url>`)
+    .map((u) => {
+      const date = lastmod.get(u) || (u.startsWith(`${ORIGIN}/animations/`) ? '' : SITEWIDE_EDIT_DATE);
+      return `  <url>\n    <loc>${u}</loc>${date ? `\n    <lastmod>${date}</lastmod>` : ''}\n  </url>`;
+    })
     .join('\n') +
   `\n</urlset>\n`;
 writeFileSync(join(root, 'public', 'sitemap.xml'), sitemap);

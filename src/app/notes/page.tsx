@@ -63,13 +63,11 @@ export default function NotesIndex() {
       <main id="content" className="mx-auto w-full max-w-6xl flex-1 px-4 sm:px-6">
         <section className="soft-band mt-8 rounded-[28px] px-6 py-10 shadow-card ring-1 ring-med-line/40 sm:px-10 lg:mt-10 lg:py-12">
           <h1 className="mt-2 max-w-3xl text-4xl text-ink sm:text-h1">
-            FMGE short notes that remember the subject for you.
+            FMGE short notes
           </h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-inksoft">
-            Every FMGE subject, distilled into the topics previous-year papers actually ask —{' '}
-            {totalPoints.toLocaleString('en-IN')}+ mark-earning facts, comparison tables, exam traps
-            and a mind map per subject. Made for the last weeks before the exam, when recall is
-            everything.
+            Revise all 19 subjects with {totalPoints.toLocaleString('en-IN')} key facts,
+            comparison tables, common exam traps and a mind map for each subject.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link href="/flashcards/" className="btn-primary rounded-full px-7 py-3.5 text-body2 font-bold text-white">
@@ -78,21 +76,6 @@ export default function NotesIndex() {
             <Link href="/qbank/" className="rounded-full border border-line/80 bg-white px-7 py-3.5 text-body2 font-bold text-med-deep shadow-card transition hover:bg-mist">
               Test yourself in the question bank
             </Link>
-          </div>
-        </section>
-
-        <section className="mt-12">
-          <article className="rounded-2xl border border-line/70 bg-white p-6 shadow-card sm:p-8">
-            <h2 className="text-h3 text-ink">{HOW[0].title}</h2>
-            <p className="mt-2 max-w-3xl text-body2 leading-relaxed text-inksoft">{HOW[0].body}</p>
-          </article>
-          <div className="mt-4 divide-y divide-line/70 rounded-2xl border border-line/70 bg-white px-6 shadow-card sm:px-8">
-            {HOW.slice(1).map((h) => (
-              <article key={h.title} className="py-5">
-                <h2 className="text-base font-bold text-ink">{h.title}</h2>
-                <p className="mt-1 max-w-3xl text-sm leading-relaxed text-inksoft">{h.body}</p>
-              </article>
-            ))}
           </div>
         </section>
 
@@ -110,7 +93,7 @@ export default function NotesIndex() {
                 <Link
                   key={s.slug}
                   href={`/notes/${s.slug}/`}
-                  className="group rounded-2xl border border-line/70 bg-white p-6 shadow-card transition-all duration-200 hover:-translate-y-1 hover:border-med/40 hover:shadow-lift"
+                  className="group rounded-2xl border border-line/70 bg-white p-6 transition-colors hover:border-med/50 hover:bg-mist"
                 >
                   <div className="flex items-start justify-between gap-3">
                     <h3 className="text-subtitle font-bold text-ink group-hover:text-med-deep">{s.name}</h3>
@@ -124,13 +107,25 @@ export default function NotesIndex() {
                   <p className="mt-3 text-caption font-semibold tabular-nums text-med-deep">
                     {stats.topics} topics · {stats.points} facts · mind map
                   </p>
-                  <span aria-hidden className="mt-4 block h-1.5 overflow-hidden rounded-full bg-mist">
-                    <span className="block h-full rounded-full bg-gradient-to-r from-med-bright to-med-deep" style={{ width: `${(s.weight / 33) * 100}%` }} />
-                  </span>
                   <p className="mt-3 text-sm font-bold text-med">Revise →</p>
                 </Link>
               );
             })}
+          </div>
+        </section>
+
+        <section className="mb-14">
+          <article className="rounded-2xl border border-line/70 bg-white p-6 shadow-card sm:p-8">
+            <h2 className="text-h3 text-ink">{HOW[0].title}</h2>
+            <p className="mt-2 max-w-3xl text-body2 leading-relaxed text-inksoft">{HOW[0].body}</p>
+          </article>
+          <div className="mt-4 divide-y divide-line/70 rounded-2xl border border-line/70 bg-white px-6 shadow-card sm:px-8">
+            {HOW.slice(1).map((h) => (
+              <article key={h.title} className="py-5">
+                <h2 className="text-base font-bold text-ink">{h.title}</h2>
+                <p className="mt-1 max-w-3xl text-sm leading-relaxed text-inksoft">{h.body}</p>
+              </article>
+            ))}
           </div>
         </section>
 

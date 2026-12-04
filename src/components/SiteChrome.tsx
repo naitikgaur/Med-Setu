@@ -2,7 +2,7 @@ import Link from 'next/link';
 import CopyUpi from './CopyUpi';
 
 export const CREDIT_LINE =
-  'Made by the efforts of Naitik Library, founded by Naitik Gaur, Gautam Nagar, New Delhi — free for FMGE students.';
+  'Published by Naitik Library, founded by Naitik Gaur in Gautam Nagar, New Delhi.';
 export const PHONES = '8920922167';
 
 /**
@@ -40,7 +40,7 @@ export function DonateBlock({ id = 'donate' }: { id?: string }) {
     <section id={id} className="no-print rounded-2xl border border-line/70 bg-white px-6 py-6 shadow-card sm:px-8">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div className="max-w-2xl">
-          <h2 className="text-lg font-bold text-ink">Donate something if you like</h2>
+          <h2 className="text-lg font-bold text-ink">Support MedSetu</h2>
           <p className="mt-1.5 text-sm leading-relaxed text-inksoft">
             MedSetu is free — every paper, test, note and flashcard. If it helped you, a small contribution helps Naitik Library keep it free for the next student. Voluntary only.
           </p>
@@ -95,6 +95,7 @@ const FOOTER_COLS: { title: string; links: [string, string][] }[] = [
   {
     title: 'Revise & Learn',
     links: [
+      ['Learn with Animations', '/animations/'],
       ['Short Notes — rapid revision', '/notes/'],
       ['Flashcards — active recall', '/flashcards/'],
       ['Blog — guides for medical students', '/blog/'],

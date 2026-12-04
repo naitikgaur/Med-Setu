@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { SiteHeader } from '../../../components/SiteHeader';
 import { SiteFooter } from '../../../components/SiteChrome';
 import { MindMap } from '../../../components/MindMap';
+import { lessonPath, lessons, matchesLessonTopic } from '../../../lib/animations';
 import { REVISE_SUBJECTS, getNotes, cardCount } from '../../../lib/notes';
 
 export function generateStaticParams() {
@@ -26,6 +27,7 @@ export default function SubjectNotesPage({ params }: { params: { subject: string
   const notes = getNotes(params.subject);
   if (!meta || !notes) notFound();
   const cards = cardCount(params.subject);
+  const subjectLessons = lessons.filter((lesson) => lesson.subject === meta.slug);
   const idx = REVISE_SUBJECTS.findIndex((s) => s.slug === params.subject);
   const next = REVISE_SUBJECTS[(idx + 1) % REVISE_SUBJECTS.length];
 
@@ -57,6 +59,9 @@ export default function SubjectNotesPage({ params }: { params: { subject: string
           <p className="mt-2 text-subtitle font-semibold text-med-deep">{notes.tagline}</p>
           <p className="pretty mt-3 max-w-[46rem] text-body2 leading-relaxed text-inksoft">{notes.intro}</p>
           <div className="mt-5 flex flex-wrap gap-3">
+            <Link href={`/animations/${params.subject}/`} className="rounded-lg border border-line bg-white px-5 py-2.5 text-sm font-bold text-med-deep hover:bg-mist">
+              Learn with Animations
+            </Link>
             {cards > 0 && (
               <Link href={`/flashcards/${params.subject}/`} className="rounded-lg bg-med px-5 py-2.5 text-sm font-bold text-white shadow-card transition-colors hover:bg-med-deep">
                 Revise with {cards} flashcards →
@@ -115,6 +120,12 @@ export default function SubjectNotesPage({ params }: { params: { subject: string
                   </span>
                 )}
               </div>
+              {subjectLessons.filter((lesson) => matchesLessonTopic(lesson, t.title)).map((lesson) => (
+                <Link key={lesson.slug} href={lessonPath(lesson)} prefetch={false}
+                  className="mr-3 mt-3 inline-flex max-w-full rounded-md border border-med-line bg-med-soft px-3 py-2 text-sm font-semibold text-med-deep hover:underline">
+                  Animation · {lesson.title}
+                </Link>
+              ))}
               <ul className="mt-4 grid gap-x-8 gap-y-2 lg:grid-cols-2">
                 {t.points.map((p) => (
                   <li key={p} className="flex gap-2.5 text-body2 leading-relaxed text-ink">

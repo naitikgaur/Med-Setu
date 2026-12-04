@@ -43,6 +43,7 @@ export default function SubjectFlashcardsPage({ params }: { params: { subject: s
             <span aria-hidden> / </span>
             <span className="text-ink">{meta.name}</span>
           </nav>
+          <Link href={`/animations/${params.subject}/`} className="mt-3 inline-flex rounded-lg border border-line bg-white px-4 py-2.5 text-sm font-semibold text-med-deep hover:bg-mist">Learn with Animations</Link>
           <div className="mt-3 flex flex-wrap items-center gap-3">
             <h1 className="text-4xl text-ink sm:text-h1">
               {meta.name} flashcards

@@ -1,135 +1,128 @@
 'use client';
+
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { BrandLockup } from './SiteChrome';
 import { getName } from '../lib/store';
 
-/**
- * Site header. Before a student has entered (no name in this tab) the
- * nav is About / Resources / Blog / Contact / Donate plus one prominent
- * "Let's Start" button. Once entered, the nav gains the preparation
- * sections: Test Series, PYP Tests, Subject-wise Tests, Question Bank,
- * Short Notes and Flashcards. On phones the nav collapses behind a
- * Menu button instead of wrapping into rows.
- */
+const groups = [
+  { name: 'Practise', links: [
+    ['Question Bank', '/qbank/'],
+    ['Grand Tests', '/tests/'],
+    ['Previous-year Tests', '/papers/'],
+    ['Subject-wise Tests', '/subjects/'],
+  ] },
+  { name: 'Revise', links: [
+    ['Short Notes & Mind Maps', '/notes/'],
+    ['Flashcards', '/flashcards/'],
+  ] },
+  { name: 'Resources', links: [
+    ['Study Resources', '/resources/'],
+    ['FMGE Guides', '/blog/'],
+    ['About MedSetu', '/about/'],
+    ['Contact', '/contact/'],
+    ['Support MedSetu', '#donate'],
+  ] },
+];
+
 export function SiteHeader() {
   const [entered, setEntered] = useState(false);
   const [open, setOpen] = useState(false);
+  const [group, setGroup] = useState('');
+  const path = usePathname() || '/';
   useEffect(() => {
     setEntered(!!getName().trim());
-  }, []);
+    setOpen(false);
+    setGroup('');
+  }, [path]);
 
-  const prepLinks: [string, string][] = entered
-    ? [
-        ['Test Series', '/tests/'],
-        ['PYP Tests', '/papers/'],
-        ['Subject-wise Tests', '/subjects/'],
-        ['Question Bank', '/qbank/'],
-      ]
-    : [];
-  const links: [string, string][] = [
-    ...prepLinks,
-    ['Short Notes', '/notes/'],
-    ['Flashcards', '/flashcards/'],
-    ['About', '/about/'],
-    ['Resources', '/resources/'],
-    ['Blog', '/blog/'],
-    ['Contact', '/contact/'],
-  ];
+  function close() {
+    setOpen(false);
+    setGroup('');
+  }
+
+  function current(href: string) {
+    return path.replace(/\/$/, '') === href.replace(/\/$/, '') ? 'page' : undefined;
+  }
 
   return (
-    <header className="no-print sticky top-0 z-40 border-b border-line/70 bg-white/85 shadow-header backdrop-blur-md">
-      <a
-        href="#content"
-        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-white focus:px-5 focus:py-2.5 focus:text-sm focus:font-bold focus:text-med-deep focus:shadow-lift"
-      >
+    <header className="no-print sticky top-0 z-40 border-b border-line bg-white">
+      <a href="#content"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-5 focus:py-3 focus:text-sm focus:font-bold focus:text-med-deep">
         Skip to content
       </a>
-      <div className="mx-auto flex min-h-14 max-w-6xl items-center justify-between gap-x-4 px-4 py-2 sm:px-6">
-        <Link href="/" className="flex items-center gap-2.5" aria-label="MedSetu home">
-          <span aria-hidden className="btn-primary flex h-9 w-9 shrink-0 items-center justify-center rounded-[11px]">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden>
+      <div className="mx-auto flex min-h-16 max-w-6xl items-center justify-between gap-2 px-4 py-2 sm:gap-4 sm:px-6">
+        <Link href="/" onClick={close} className="flex shrink-0 items-center gap-2.5" aria-label="MedSetu home">
+          <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-med-deep">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M2.5 12h4l2.2-5.5 3.6 10 2.7-4.5h6.5" stroke="#fff" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </span>
           <BrandLockup />
-          <span className="hidden border-l border-line pl-2.5 text-micro font-medium uppercase tracking-[0.12em] text-inksoft sm:inline">
-            Complete FMGE Preparation
-          </span>
         </Link>
-
-        {/* Desktop nav */}
-        <nav className="hidden flex-wrap items-center gap-1 text-sm font-medium lg:flex" aria-label="Main">
-          {links.map(([label, href]) => (
-            <Link
-              key={href}
-              href={href}
-              className={`rounded-full px-3 py-2.5 transition-colors hover:bg-med-soft ${
-                prepLinks.some(([, h]) => h === href) || href === '/notes/' || href === '/flashcards/'
-                  ? 'font-semibold text-med-deep'
-                  : 'text-ink'
-              }`}
-            >
-              {label}
-            </Link>
+        <nav className="ml-auto hidden items-center gap-1 text-sm font-semibold md:flex" aria-label="Main"
+          onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setGroup(''); }}
+          onKeyDown={(event) => {
+            if (event.key !== 'Escape' || !group) return;
+            document.getElementById(`nav-${group}`)?.focus();
+            setGroup('');
+          }}>
+          <Link href="/animations/" onClick={close} aria-current={current('/animations/')}
+            className={`rounded-lg px-3 py-3 text-med-deep hover:bg-med-soft ${path.startsWith('/animations') ? 'bg-med-soft' : ''}`}>
+            Learn with Animations
+          </Link>
+          {groups.map(({ name, links }) => (
+            <div key={name} className="relative">
+              <button type="button" id={`nav-${name}`} aria-expanded={group === name} aria-controls={`nav-panel-${name}`}
+                onClick={() => setGroup(group === name ? '' : name)}
+                className="flex items-center gap-1 rounded-lg px-3 py-3 text-ink hover:bg-med-soft">
+                {name}<span className="text-med" aria-hidden="true">⌄</span>
+              </button>
+              <ul id={`nav-panel-${name}`} hidden={group !== name}
+                className="absolute right-0 top-full z-50 min-w-52 rounded-xl border border-line bg-white p-1 shadow-card">
+                {links.map(([label, href]) => <li key={href}>
+                  <Link href={href} aria-current={current(href)} onClick={close}
+                    className="block rounded-md px-3 py-3 text-ink hover:bg-med-soft aria-[current=page]:bg-med-soft">
+                    {label}
+                  </Link>
+                </li>)}
+              </ul>
+            </div>
           ))}
-          <a
-            href="#donate"
-            className="ml-1 rounded-full border border-accent/40 bg-accent-soft px-3.5 py-2.5 font-semibold text-accent-deep transition-colors hover:bg-accent hover:text-white"
-          >
-            Donate
-          </a>
-          {!entered && (
-            <Link href="/start/" className="btn-primary ml-2 rounded-full px-5 py-2.5 font-semibold text-white">
-              Let&apos;s Start
-            </Link>
-          )}
         </nav>
-
-        {/* Mobile actions */}
-        <div className="flex items-center gap-2 lg:hidden">
-          {!entered && (
-            <Link href="/start/" className="btn-primary rounded-full px-4 py-2.5 text-sm font-semibold text-white">
-              Let&apos;s Start
-            </Link>
-          )}
-          <button
-            type="button"
-            onClick={() => setOpen((v) => !v)}
-            aria-expanded={open}
-            aria-controls="mobile-nav"
-            className="flex h-11 w-11 items-center justify-center rounded-full text-med-deep transition-colors hover:bg-med-soft"
-          >
+        <div className="ml-auto flex shrink-0 items-center gap-1 sm:gap-2 md:ml-0">
+          {!entered && <Link href="/start/" onClick={close}
+            className="rounded-lg bg-med-deep px-3 py-3 text-sm font-semibold text-white hover:bg-med sm:px-4">
+            <span className="max-[360px]:hidden">Start studying</span>
+            <span className="hidden max-[360px]:inline">Start</span>
+          </Link>}
+          <button type="button" onClick={() => setOpen((value) => !value)} aria-expanded={open} aria-controls="mobile-nav"
+            className="flex h-11 w-11 items-center justify-center rounded-lg text-med-deep hover:bg-med-soft md:hidden">
             <span className="sr-only">{open ? 'Close menu' : 'Open menu'}</span>
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
               {open ? <path d="M5 5l14 14M19 5L5 19" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
             </svg>
           </button>
         </div>
       </div>
-
-      {/* Mobile nav panel */}
-      {open && (
-        <nav id="mobile-nav" className="border-t border-line/70 bg-white/95 px-4 pb-4 pt-2 backdrop-blur-md lg:hidden" aria-label="Main">
-          {links.map(([label, href]) => (
-            <Link
-              key={href}
-              href={href}
-              onClick={() => setOpen(false)}
-              className="block rounded-xl px-4 py-3 text-body2 font-semibold text-ink transition-colors hover:bg-med-soft hover:text-med-deep"
-            >
-              {label}
-            </Link>
-          ))}
-          <a
-            href="#donate"
-            onClick={() => setOpen(false)}
-            className="mt-1 block rounded-xl bg-accent-soft px-4 py-3 text-body2 font-semibold text-accent-deep"
-          >
-            Donate
-          </a>
-        </nav>
-      )}
+      <nav id="mobile-nav" hidden={!open} className="max-h-[75dvh] overflow-y-auto border-t border-line px-4 py-3 md:hidden" aria-label="Main">
+        <Link href="/animations/" onClick={close} aria-current={current('/animations/')}
+          className="block rounded-lg bg-med-soft px-3 py-3 font-bold text-med-deep">Learn with Animations</Link>
+        {groups.map(({ name, links }) => (
+          <div key={name} className="mt-3 border-t border-line pt-2">
+            <p className="px-3 py-1 text-sm font-bold text-inksoft">{name}</p>
+            <ul className="grid grid-cols-2 gap-1">
+              {links.map(([label, href]) => <li key={href}>
+                <Link href={href} onClick={close} aria-current={current(href)}
+                  className="block rounded-lg px-3 py-3 text-sm font-semibold text-ink hover:bg-med-soft aria-[current=page]:bg-med-soft">
+                  {label}
+                </Link>
+              </li>)}
+            </ul>
+          </div>
+        ))}
+      </nav>
     </header>
   );
 }

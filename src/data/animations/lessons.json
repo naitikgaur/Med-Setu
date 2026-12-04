@@ -1,0 +1,1771 @@
+[
+  {
+    "subject": "anatomy",
+    "slug": "brachial-plexus",
+    "title": "Brachial plexus",
+    "summary": "Follow C5–T1 through roots, trunks and divisions to the cords.",
+    "noteTopic": "Brachial Plexus",
+    "reference": {
+      "title": "Bharat Skills · Physiotherapy Technician, Brachial Plexus",
+      "url": "https://bharatskills.gov.in/pdf/E_Books/CTS/89/English/TT/Physiotheraphy%20Technician%20-%20TT%20%28NSQF%202022%29.pdf#page=46"
+    },
+    "steps": [
+      {
+        "title": "Roots",
+        "description": "C5 to T1 are the usual anterior rami contributing to the plexus."
+      },
+      {
+        "title": "Trunks",
+        "description": "C5 and C6 join the upper trunk, C7 forms the middle trunk, and C8 and T1 join the lower trunk."
+      },
+      {
+        "title": "Divisions",
+        "description": "Each trunk splits into an anterior and a posterior division."
+      },
+      {
+        "title": "Cords",
+        "description": "The upper and middle anterior divisions form the lateral cord. The lower anterior division forms the medial cord. All three posterior divisions form the posterior cord."
+      }
+    ]
+  },
+  {
+    "subject": "physiology",
+    "slug": "action-potential",
+    "title": "Neuronal action potential",
+    "summary": "Watch sodium and potassium currents change as the membrane depolarises and repolarises.",
+    "noteTopic": "Membrane Potential",
+    "reference": {
+      "title": "OpenStax · The Action Potential",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential"
+    },
+    "steps": [
+      {
+        "title": "Rest and threshold",
+        "description": "A depolarising stimulus brings the membrane toward threshold."
+      },
+      {
+        "title": "Depolarisation",
+        "description": "Voltage-gated sodium channels open. Sodium enters and the membrane potential rises rapidly."
+      },
+      {
+        "title": "Repolarisation",
+        "description": "Sodium channels inactivate. Delayed potassium channel opening allows potassium to leave the cell."
+      },
+      {
+        "title": "After-hyperpolarisation",
+        "description": "Potassium conductance stays elevated briefly, bringing the potential below its resting level before it returns."
+      }
+    ]
+  },
+  {
+    "subject": "biochemistry",
+    "slug": "oxidative-phosphorylation",
+    "title": "Oxidative phosphorylation",
+    "summary": "Track electrons, proton pumping and ATP synthase across the inner mitochondrial membrane.",
+    "noteTopic": "Electron Transport Chain",
+    "reference": {
+      "title": "OpenStax · Oxidative Phosphorylation",
+      "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation"
+    },
+    "steps": [
+      {
+        "title": "Electron entry",
+        "description": "NADH supplies electrons at complex I. Electrons from succinate enter at complex II, which does not pump protons."
+      },
+      {
+        "title": "Proton pumping",
+        "description": "Electrons pass via ubiquinone to III and via cytochrome c to IV. Complexes I, III and IV move protons from matrix to intermembrane space."
+      },
+      {
+        "title": "Oxygen reduction",
+        "description": "Complex IV transfers electrons to oxygen. Oxygen is reduced to water."
+      },
+      {
+        "title": "ATP synthesis",
+        "description": "Protons flow back to the matrix through ATP synthase. The gradient powers synthesis of ATP from ADP and phosphate."
+      }
+    ]
+  },
+  {
+    "subject": "pathology",
+    "slug": "leukocyte-recruitment",
+    "title": "Leukocyte recruitment in acute inflammation",
+    "summary": "See how a leukocyte leaves a postcapillary venule and enters inflamed tissue.",
+    "noteTopic": "Cell Injury, Inflammation",
+    "reference": {
+      "title": "OpenStax · Inflammation and Fever",
+      "url": "https://openstax.org/books/microbiology/pages/17-5-inflammation-and-fever"
+    },
+    "steps": [
+      {
+        "title": "Rolling",
+        "description": "Selectins mediate transient attachments that slow leukocytes along the activated endothelium."
+      },
+      {
+        "title": "Firm adhesion",
+        "description": "Chemokines activate leukocyte integrins. High-affinity integrin binding arrests the leukocyte."
+      },
+      {
+        "title": "Transmigration",
+        "description": "The leukocyte crosses the endothelial barrier, commonly between adjacent endothelial cells."
+      },
+      {
+        "title": "Chemotaxis",
+        "description": "In tissue, the leukocyte moves toward a higher concentration of chemoattractant."
+      }
+    ]
+  },
+  {
+    "subject": "microbiology",
+    "slug": "gram-stain",
+    "title": "How Gram staining differentiates bacteria",
+    "summary": "Compare the colour changes of two bacterial envelope types during differential staining.",
+    "noteTopic": "Culture Media & Stains",
+    "reference": {
+      "title": "OpenStax · Staining Microscopic Specimens",
+      "url": "https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens"
+    },
+    "steps": [
+      {
+        "title": "Primary stain",
+        "description": "Crystal violet stains both types purple."
+      },
+      {
+        "title": "Mordant",
+        "description": "Iodine helps form the crystal violet–iodine complex in both cell types."
+      },
+      {
+        "title": "Decolourisation",
+        "description": "Gram-positive cells retain the complex in thick peptidoglycan. Gram-negative cells lose the primary stain."
+      },
+      {
+        "title": "Counterstain",
+        "description": "Safranin makes decolourised Gram-negative cells pink. Gram-positive cells remain visibly purple."
+      }
+    ]
+  },
+  {
+    "subject": "pharmacology",
+    "slug": "competitive-antagonism",
+    "title": "Reversible competitive antagonism",
+    "summary": "See why more agonist can restore the same maximal response.",
+    "noteTopic": "General Pharmacology",
+    "reference": {
+      "title": "MSD Manual · Drug–Receptor Interactions",
+      "url": "https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacodynamics/drug-receptor-interactions"
+    },
+    "steps": [
+      {
+        "title": "Agonist alone",
+        "description": "The response rises with agonist concentration and approaches a maximum."
+      },
+      {
+        "title": "Antagonist present",
+        "description": "An antagonist competes for the same receptor binding site. At the original agonist concentration, response falls."
+      },
+      {
+        "title": "Rightward shift",
+        "description": "A higher agonist concentration restores the same response. The concentration required for half-maximal response increases."
+      },
+      {
+        "title": "Same maximum",
+        "description": "With a reversible competitive antagonist, enough agonist can still produce the original maximum."
+      }
+    ]
+  },
+  {
+    "subject": "forensic-medicine",
+    "slug": "postmortem-lividity",
+    "title": "Postmortem lividity",
+    "summary": "Visualise passive pooling in dependent vessels and relative pallor at pressure points.",
+    "noteTopic": "Postmortem Changes",
+    "reference": {
+      "title": "PubMed · Livor mortis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42320238/"
+    },
+    "steps": [
+      {
+        "title": "After circulation stops",
+        "description": "Blood is no longer being circulated by the heart."
+      },
+      {
+        "title": "Dependent pooling",
+        "description": "Gravity draws blood into vessels in dependent parts of the body."
+      },
+      {
+        "title": "Visible discolouration",
+        "description": "Pooling can produce purple-red discolouration in dependent skin."
+      },
+      {
+        "title": "Pressure pallor",
+        "description": "External pressure compresses superficial vessels and can leave a paler contact area."
+      }
+    ]
+  },
+  {
+    "subject": "medicine",
+    "slug": "complete-heart-block",
+    "title": "Complete AV block on ECG",
+    "summary": "Compare linked atrial and ventricular activation with independent atrial and escape rhythms.",
+    "noteTopic": "ECG Patterns & Arrhythmias",
+    "reference": {
+      "title": "MSD Manual · Atrioventricular Block",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block"
+    },
+    "steps": [
+      {
+        "title": "Normal conduction",
+        "description": "In this example, every P wave is followed by a QRS complex at a consistent PR interval."
+      },
+      {
+        "title": "Atrial rhythm",
+        "description": "With complete AV block, the atria continue to depolarise independently."
+      },
+      {
+        "title": "Escape rhythm",
+        "description": "The ventricles are activated by an escape pacemaker. In this example, the ventricular rhythm is slower."
+      },
+      {
+        "title": "AV dissociation",
+        "description": "The P waves and QRS complexes keep their own rhythms, with no fixed PR interval."
+      }
+    ]
+  },
+  {
+    "subject": "surgery",
+    "slug": "gallstone-obstruction",
+    "title": "Gallstones and the biliary tree",
+    "summary": "Follow a stone from the gallbladder and compare obstruction at three different sites.",
+    "noteTopic": "Hepatobiliary & Gallstone Disease",
+    "reference": {
+      "title": "NIDDK · Symptoms and Causes of Gallstones",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/symptoms-causes"
+    },
+    "steps": [
+      {
+        "title": "Normal drainage",
+        "description": "Hepatic bile drains toward the duodenum. The cystic duct connects the gallbladder to the main duct."
+      },
+      {
+        "title": "Cystic duct",
+        "description": "Obstruction at the gallbladder outlet impedes gallbladder drainage while hepatic bile can still reach the duodenum."
+      },
+      {
+        "title": "Common bile duct",
+        "description": "A stone in the common bile duct can impede bile drainage from the liver."
+      },
+      {
+        "title": "Distal obstruction",
+        "description": "A stone at the shared outlet can also impede pancreatic drainage and precipitate pancreatitis."
+      }
+    ]
+  },
+  {
+    "subject": "obstetrics-gynaecology",
+    "slug": "ovarian-cycle",
+    "title": "Ovarian cycle and ovulation",
+    "summary": "Line up changes in the follicle with the rise in oestradiol, the LH surge and the luteal phase.",
+    "noteTopic": "Menstrual Physiology",
+    "reference": {
+      "title": "OpenStax · Physiology of the Ovarian Reproductive System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system"
+    },
+    "steps": [
+      {
+        "title": "Follicular phase",
+        "description": "The developing dominant follicle produces increasing amounts of oestradiol."
+      },
+      {
+        "title": "LH surge",
+        "description": "Sustained high oestradiol near mid-cycle drives positive feedback and a surge in luteinising hormone."
+      },
+      {
+        "title": "Ovulation",
+        "description": "The LH surge triggers ovulation. The oocyte is released from the dominant follicle."
+      },
+      {
+        "title": "Luteal phase",
+        "description": "The ruptured follicle forms the corpus luteum, which secretes progesterone. Without luteal rescue, hormone levels later fall."
+      }
+    ]
+  },
+  {
+    "subject": "community-medicine",
+    "slug": "epidemic-curves",
+    "title": "Reading epidemic curves",
+    "summary": "Watch cases accumulate by onset time in point-source and propagated outbreak examples.",
+    "noteTopic": "Epidemiology Basics",
+    "reference": {
+      "title": "CDC · Using an Epi Curve to Determine Mode of Spread",
+      "url": "https://www.cdc.gov/training/quicklearns/epimode/"
+    },
+    "steps": [
+      {
+        "title": "Read the axes",
+        "description": "Bars group cases by time of symptom onset. Bar height shows the number of cases."
+      },
+      {
+        "title": "Point source",
+        "description": "A brief common exposure can produce a cluster of onsets within roughly one incubation period."
+      },
+      {
+        "title": "Propagated spread",
+        "description": "Successive waves may appear as transmission continues between people."
+      },
+      {
+        "title": "Interpret the pattern",
+        "description": "The shape supports a hypothesis about spread. Exposure history and other epidemiological evidence are still needed."
+      }
+    ]
+  },
+  {
+    "subject": "paediatrics",
+    "slug": "circulation-at-birth",
+    "title": "Circulation at birth",
+    "summary": "Trace how lung expansion and loss of placental flow change the neonatal circulation.",
+    "noteTopic": "Neonatology Essentials",
+    "reference": {
+      "title": "MSD Manual · Perinatal Physiology",
+      "url": "https://www.msdmanuals.com/professional/pediatrics/perinatal-physiology/perinatal-physiology"
+    },
+    "steps": [
+      {
+        "title": "Before birth",
+        "description": "Pulmonary vascular resistance is high. The foramen ovale and ductus arteriosus allow much of the blood to bypass the lungs."
+      },
+      {
+        "title": "First breaths",
+        "description": "Lung expansion and oxygenation lower pulmonary vascular resistance. Pulmonary blood flow increases."
+      },
+      {
+        "title": "Pressure reversal",
+        "description": "Cord clamping removes the low-resistance placental circulation. Greater pulmonary venous return raises left atrial pressure relative to right."
+      },
+      {
+        "title": "Shunt closure",
+        "description": "The pressure change closes the foramen ovale functionally. The ductus arteriosus constricts after birth and closes on a different time course."
+      }
+    ]
+  },
+  {
+    "subject": "ophthalmology",
+    "slug": "accommodation",
+    "title": "Accommodation for near vision",
+    "summary": "Watch lens curvature and light paths change when the eye shifts focus from far to near.",
+    "noteTopic": "Refractive Errors",
+    "reference": {
+      "title": "OpenStax · Sensory Perception",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+    },
+    "steps": [
+      {
+        "title": "Distance vision",
+        "description": "The ciliary muscle relaxes. Zonular tension keeps the lens relatively flat."
+      },
+      {
+        "title": "Near target",
+        "description": "Diverging light from a near object needs more optical power to focus on the retina."
+      },
+      {
+        "title": "Lens rounds",
+        "description": "Ciliary muscle contraction reduces zonular tension, allowing the lens to become rounder."
+      },
+      {
+        "title": "Near focus",
+        "description": "The rounder lens refracts light more strongly. The image comes into focus on the retina."
+      }
+    ]
+  },
+  {
+    "subject": "ent",
+    "slug": "middle-ear-transmission",
+    "title": "Sound transmission through the middle ear",
+    "summary": "Follow vibration from the tympanic membrane to the oval window.",
+    "noteTopic": "Tuning Fork Tests & Hearing Assessment",
+    "reference": {
+      "title": "OpenStax · Sensory Perception",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+    },
+    "steps": [
+      {
+        "title": "Tympanic membrane",
+        "description": "Pressure waves in the canal drive vibration of the tympanic membrane."
+      },
+      {
+        "title": "Malleus and incus",
+        "description": "Motion transfers through the malleus attached to the membrane and then to the incus."
+      },
+      {
+        "title": "Stapes and oval window",
+        "description": "The stapes footplate moves at the oval window, transferring vibration into the cochlear fluid."
+      },
+      {
+        "title": "Cochlear fluid",
+        "description": "The round window moves in response, allowing fluid displacement when the stapes moves."
+      }
+    ]
+  },
+  {
+    "subject": "anaesthesia",
+    "slug": "capnography-waveform",
+    "title": "The capnography waveform",
+    "summary": "Connect the capnogram to gas moving through the airway during one breath.",
+    "noteTopic": "Anaesthesia Emergencies & Monitoring",
+    "reference": {
+      "title": "Scientific Reports · Normal capnogram phases",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6072040/"
+    },
+    "steps": [
+      {
+        "title": "Early expiration",
+        "description": "Gas from the anatomical dead space reaches the sensor first, so measured carbon dioxide remains near zero."
+      },
+      {
+        "title": "Expiratory upstroke",
+        "description": "As alveolar gas mixes with dead-space gas and reaches the sensor, measured carbon dioxide rises."
+      },
+      {
+        "title": "Alveolar plateau",
+        "description": "Exhaled gas is predominantly alveolar. The value at the end of expiration is end-tidal carbon dioxide."
+      },
+      {
+        "title": "Inspiration",
+        "description": "Fresh inspired gas brings the measured carbon dioxide back toward baseline."
+      }
+    ]
+  },
+  {
+    "subject": "orthopaedics",
+    "slug": "fracture-healing",
+    "title": "Secondary fracture healing",
+    "summary": "Watch a fracture progress from haematoma to soft callus, hard callus and remodelling.",
+    "noteTopic": "Fracture Complications",
+    "reference": {
+      "title": "OpenStax · Fractures and Bone Repair",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-5-fractures-bone-repair"
+    },
+    "steps": [
+      {
+        "title": "Haematoma",
+        "description": "Vessels disrupted by the fracture bleed and a haematoma forms around the break."
+      },
+      {
+        "title": "Soft callus",
+        "description": "Fibrous tissue and cartilage bridge the fracture and improve stability."
+      },
+      {
+        "title": "Hard callus",
+        "description": "Woven bone replaces parts of the soft callus, giving a stronger bridge."
+      },
+      {
+        "title": "Remodelling",
+        "description": "Woven bone is replaced by more organised bone. The shape adapts gradually to loading."
+      }
+    ]
+  },
+  {
+    "subject": "dermatology",
+    "slug": "blister-planes",
+    "title": "Where a blister forms in the skin",
+    "summary": "Compare a split within the epidermis with a split at the dermoepidermal junction.",
+    "noteTopic": "Autoimmune & Connective-Tissue Skin Disease",
+    "reference": {
+      "title": "DermNet · Blistering skin diseases",
+      "url": "https://dermnetnz.org/cme/emergencies/blistering-skin-diseases"
+    },
+    "steps": [
+      {
+        "title": "Intact skin",
+        "description": "The epidermis lies above the basement membrane zone and dermis."
+      },
+      {
+        "title": "Intraepidermal split",
+        "description": "In pemphigus vulgaris, loss of keratinocyte adhesion produces a split above the basal layer."
+      },
+      {
+        "title": "Subepidermal split",
+        "description": "In bullous pemphigoid, separation at the basement membrane zone lifts the epidermis as a thicker roof."
+      },
+      {
+        "title": "Compare the roofs",
+        "description": "A thinner roof tends to rupture more readily. The thickness helps explain flaccid versus tense blisters."
+      }
+    ]
+  },
+  {
+    "subject": "psychiatry",
+    "slug": "avoidance-cycle",
+    "title": "The fear and avoidance cycle",
+    "summary": "See why immediate relief can reinforce avoidance and keep a fear going.",
+    "noteTopic": "Anxiety Disorders, Panic & Phobias",
+    "reference": {
+      "title": "NHS · Facing Your Fears",
+      "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/facing-your-fears/"
+    },
+    "steps": [
+      {
+        "title": "Trigger and fear",
+        "description": "An anticipated or encountered trigger can increase fear."
+      },
+      {
+        "title": "Avoidance",
+        "description": "Leaving or avoiding the situation can rapidly reduce distress."
+      },
+      {
+        "title": "Short-term relief",
+        "description": "That relief can reinforce avoidance, increasing the likelihood of avoiding again."
+      },
+      {
+        "title": "Longer-term effect",
+        "description": "Avoidance limits opportunities to learn that the feared outcome may not happen. The next encounter can still provoke fear."
+      }
+    ]
+  },
+  {
+    "subject": "radiology",
+    "slug": "computed-tomography",
+    "title": "How CT builds a cross-sectional image",
+    "summary": "Follow measurements around a slice and see why one projection cannot locate a structure in depth.",
+    "noteTopic": "Views, Sinuses & Imaging Basics",
+    "reference": {
+      "title": "FDA · Computed Tomography",
+      "url": "https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/computed-tomography-ct"
+    },
+    "steps": [
+      {
+        "title": "One projection",
+        "description": "An X-ray source sends a beam through the slice. Opposing detectors measure the transmitted X-rays."
+      },
+      {
+        "title": "Multiple angles",
+        "description": "The source and detector array sample the same slice from many directions as they rotate."
+      },
+      {
+        "title": "Reconstruction",
+        "description": "A computer combines the projection measurements to estimate attenuation at different locations in the slice."
+      },
+      {
+        "title": "Cross-section",
+        "description": "The reconstructed map is displayed in greyscale. This illustration uses a simple phantom rather than patient anatomy."
+      }
+    ]
+  },
+  {
+    "subject": "physiology",
+    "slug": "cardiac-cycle",
+    "title": "The cardiac cycle on a Wiggers diagram",
+    "summary": "Watch the valves and chambers move as ventricular pressure and volume change.",
+    "noteTopic": "Cardiac Cycle",
+    "reference": {
+      "title": "OpenStax · Cardiac Cycle",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle"
+    },
+    "steps": [
+      {
+        "title": "Ventricular filling",
+        "description": "The atrioventricular valves are open while blood flows from the atria into the ventricles."
+      },
+      {
+        "title": "Isovolumetric contraction",
+        "description": "Ventricular pressure rises after the atrioventricular valves close. Both valve sets are closed, and ventricular volume is briefly constant."
+      },
+      {
+        "title": "Ejection",
+        "description": "The semilunar valves open when ventricular pressure exceeds arterial pressure. Ventricular volume falls."
+      },
+      {
+        "title": "Isovolumetric relaxation",
+        "description": "The semilunar valves close. Ventricular pressure falls before the atrioventricular valves reopen."
+      }
+    ]
+  },
+  {
+    "subject": "physiology",
+    "slug": "sliding-filaments",
+    "title": "Sliding filaments in skeletal muscle",
+    "summary": "See the overlap of actin and myosin increase as a sarcomere shortens.",
+    "noteTopic": "Muscle Physiology",
+    "reference": {
+      "title": "OpenStax · Muscle Fiber Contraction and Relaxation",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+    },
+    "steps": [
+      {
+        "title": "Filaments at rest",
+        "description": "The pale actin filaments and darker myosin filaments overlap in the sarcomere."
+      },
+      {
+        "title": "Sliding",
+        "description": "Active myosin generates force on actin. In the animation, thin filaments move toward the centre of the sarcomere."
+      },
+      {
+        "title": "Shortening",
+        "description": "Greater overlap brings both ends of the sarcomere closer together. The filaments themselves retain their lengths."
+      },
+      {
+        "title": "Relaxation",
+        "description": "When activation stops, cross-bridge cycling ceases. External stretch or elastic forces can return the muscle toward its resting length."
+      }
+    ]
+  },
+  {
+    "subject": "anatomy",
+    "slug": "heart-surface",
+    "title": "External anatomy of the heart",
+    "summary": "Rotate a 3D model to compare the apex, base and origins of the great vessels.",
+    "noteTopic": "Thorax",
+    "reference": {
+      "title": "OpenStax · Heart Anatomy",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+    },
+    "steps": [
+      {
+        "title": "Apex",
+        "description": "Find the tapered end of the heart. The apex is formed by the left ventricle and points inferiorly and to the left in the body."
+      },
+      {
+        "title": "Base",
+        "description": "Rotate toward the broad end. The anatomical base is the posterior surface and is formed primarily by the left atrium."
+      },
+      {
+        "title": "Great vessels",
+        "description": "Several major vessels enter or leave the heart near its upper border. Use rotation to compare relative positions."
+      },
+      {
+        "title": "External view",
+        "description": "This model shows surface relationships. Pair it with the cardiac cycle to study chambers and valves in cross-section."
+      }
+    ]
+  },
+  {
+    "subject": "physiology",
+    "slug": "lung-volumes",
+    "title": "Lung volumes during a breathing manoeuvre",
+    "summary": "Trace quiet breathing, maximum inspiration, forced expiration and the air remaining in the lungs.",
+    "noteTopic": "Respiratory Mechanics & Spirometry",
+    "reference": {
+      "title": "OpenStax · The Process of Breathing",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+    },
+    "steps": [
+      {
+        "title": "Tidal volume",
+        "description": "Quiet breathing moves a small volume in and out with each breath."
+      },
+      {
+        "title": "Inspiratory reserve",
+        "description": "A maximal inspiration from the end of a quiet inspiration adds the inspiratory reserve volume."
+      },
+      {
+        "title": "Expiratory reserve",
+        "description": "Below the end of a normal expiration, additional air can be expelled. This is the expiratory reserve volume."
+      },
+      {
+        "title": "Residual volume",
+        "description": "Air remains after maximal expiration. Simple spirometry cannot measure that retained air directly."
+      }
+    ]
+  },
+  {
+    "subject": "pathology",
+    "slug": "haemostasis",
+    "title": "From platelet plug to fibrin clot",
+    "summary": "Watch adhesion, platelet recruitment and fibrin formation at a small vessel injury.",
+    "noteTopic": "Platelet & Coagulation Disorders",
+    "reference": {
+      "title": "OpenStax · Hemostasis",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis"
+    },
+    "steps": [
+      {
+        "title": "Vascular response",
+        "description": "The small vessel constricts locally and the injury exposes subendothelial material."
+      },
+      {
+        "title": "Platelet adhesion",
+        "description": "Von Willebrand factor helps tether platelets to exposed collagen through platelet GPIb."
+      },
+      {
+        "title": "Platelet aggregation",
+        "description": "Activated platelets recruit others. Fibrinogen bridges activated GPIIb/IIIa receptors."
+      },
+      {
+        "title": "Fibrin stabilisation",
+        "description": "Thrombin converts fibrinogen to fibrin, which forms a supporting mesh around the platelet plug."
+      }
+    ]
+  },
+  {
+    "subject": "radiology",
+    "slug": "extra-axial-haematomas",
+    "title": "Epidural and subdural haematomas on CT",
+    "summary": "Watch how the layers around the brain shape two common extra-axial bleeding patterns.",
+    "noteTopic": "Intracranial Haemorrhage",
+    "reference": {
+      "title": "NCBI Bookshelf · Traumatic Neuroemergency",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554351/"
+    },
+    "steps": [
+      {
+        "title": "Layers",
+        "description": "Epidural blood collects between the inner skull and the dura. Subdural blood lies deeper, at the dura–arachnoid interface."
+      },
+      {
+        "title": "Epidural pattern",
+        "description": "The dura is tightly anchored at cranial sutures. An epidural haematoma commonly stays within these boundaries and forms a lens shape."
+      },
+      {
+        "title": "Subdural pattern",
+        "description": "A subdural haematoma may extend across sutures along the brain surface. It often forms a crescent and is limited by dural reflections."
+      },
+      {
+        "title": "Compare",
+        "description": "These are characteristic patterns in a simplified axial view. Real scans can show atypical appearances or combined injuries."
+      }
+    ]
+  },
+  {
+    "subject": "orthopaedics",
+    "slug": "knee-flexion-during-gait",
+    "title": "Knee flexion during gait",
+    "summary": "Read an animated angle trace and identify how the knee moves during one walking cycle.",
+    "noteTopic": "Clinical Tests & Signs",
+    "reference": {
+      "title": "Arnold et al. · Knee Motion in Normal Gait",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2795578/"
+    },
+    "steps": [
+      {
+        "title": "Initial contact and loading",
+        "description": "After the foot contacts the ground, the knee flexes slightly as the limb takes weight."
+      },
+      {
+        "title": "Midstance",
+        "description": "As the body moves over the planted foot, the knee extends again."
+      },
+      {
+        "title": "Swing",
+        "description": "After toe-off, greater knee flexion helps the foot clear the floor."
+      },
+      {
+        "title": "Terminal swing",
+        "description": "The knee extends as the foot prepares for its next contact. The curve is an illustrative example."
+      }
+    ]
+  },
+  {
+    "subject": "radiology",
+    "slug": "axial-brain-mri",
+    "title": "Moving through axial brain MRI slices",
+    "summary": "Follow how structures appear and disappear as a stack of axial images advances.",
+    "noteTopic": "Views, Sinuses & Imaging Basics",
+    "reference": {
+      "title": "NIBIB · Magnetic Resonance Imaging",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/magnetic-resonance-imaging-mri"
+    },
+    "steps": [
+      {
+        "title": "One slice",
+        "description": "An axial image represents a plane across the head at a particular level."
+      },
+      {
+        "title": "Scroll through the stack",
+        "description": "As the selected level changes, neighbouring sections show different cross-sectional shapes."
+      },
+      {
+        "title": "Recognise continuity",
+        "description": "Follow structures across consecutive sections to understand their shape in three dimensions."
+      },
+      {
+        "title": "Interpret the motion",
+        "description": "The loop advances through spatial levels. The anatomy itself is stationary."
+      }
+    ]
+  },
+  {
+    "subject": "anatomy",
+    "slug": "meiosis",
+    "title": "Meiosis and chromosome segregation",
+    "summary": "Trace chromosome pairing, recombination and segregation through two divisions.",
+    "noteTopic": "General Embryology",
+    "reference": {
+      "title": "OpenStax · The Process of Meiosis",
+      "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+    },
+    "steps": [
+      {
+        "title": "Before division",
+        "description": "DNA replication produces sister chromatids. Homologous chromosomes pair during prophase I."
+      },
+      {
+        "title": "Recombination",
+        "description": "Crossing over takes place between nonsister chromatids of homologous chromosomes."
+      },
+      {
+        "title": "Meiosis I",
+        "description": "Homologous chromosomes separate. Sister chromatids remain attached."
+      },
+      {
+        "title": "Meiosis II",
+        "description": "Sister chromatids separate in a second division, producing haploid products. The diagram shows a general meiotic sequence."
+      }
+    ]
+  },
+  {
+    "subject": "obstetrics-gynaecology",
+    "slug": "early-fetal-movement",
+    "title": "Early fetal movement on ultrasound",
+    "summary": "Observe how an early fetus changes position within a 2D ultrasound plane.",
+    "noteTopic": "Early Pregnancy",
+    "reference": {
+      "title": "NIBIB · Ultrasound",
+      "url": "https://www.nibib.nih.gov/science-education/science-topics/ultrasound"
+    },
+    "steps": [
+      {
+        "title": "Orient to the image",
+        "description": "This short example shows a fetus at around nine weeks of gestation. The dark area surrounding it is fluid."
+      },
+      {
+        "title": "Watch across frames",
+        "description": "Follow changes in position over the clip. Ultrasound shows motion as a sequence of frames."
+      },
+      {
+        "title": "Recognise the imaging plane",
+        "description": "Some structures move into or out of the section, so the outlines visible on screen can change."
+      },
+      {
+        "title": "Put the example in context",
+        "description": "This is a single illustrative clip. Early fetal anatomy and viability are evaluated using the complete examination."
+      }
+    ]
+  },
+  {
+    "subject": "biochemistry",
+    "slug": "bilirubin-transport",
+    "title": "From haem to bilirubin",
+    "summary": "Trace how bilirubin moves from macrophages to liver and bile.",
+    "noteTopic": "Heme Metabolism",
+    "reference": {
+      "title": "OpenStax · Erythrocytes",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes"
+    },
+    "steps": [
+      {
+        "title": "Haem breakdown",
+        "description": "Macrophages break down haem from ageing erythrocytes. Biliverdin is formed and then reduced to unconjugated bilirubin."
+      },
+      {
+        "title": "Blood transport",
+        "description": "Unconjugated bilirubin is poorly water-soluble and travels to the liver bound to albumin."
+      },
+      {
+        "title": "Conjugation",
+        "description": "Hepatic UGT1A1 conjugates bilirubin with glucuronic acid, increasing its water solubility."
+      },
+      {
+        "title": "Biliary excretion",
+        "description": "Conjugated bilirubin enters bile and reaches the intestine, where further metabolism takes place."
+      }
+    ]
+  },
+  {
+    "subject": "microbiology",
+    "slug": "immune-memory",
+    "title": "Primary and secondary antibody responses",
+    "summary": "Compare two antibody responses to the same antigen and see the effect of immune memory.",
+    "noteTopic": "Immunology Basics",
+    "reference": {
+      "title": "OpenStax · The Adaptive Immune Response",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies"
+    },
+    "steps": [
+      {
+        "title": "First encounter",
+        "description": "Antigen-specific B cells are selected and activated during the primary response."
+      },
+      {
+        "title": "Primary response",
+        "description": "Some activated B cells become plasma cells and secrete antibodies. Antibody levels rise after a lag and subsequently fall."
+      },
+      {
+        "title": "Immune memory",
+        "description": "Memory B cells can persist after the primary response has subsided."
+      },
+      {
+        "title": "Repeat encounter",
+        "description": "On re-exposure to the same antigen, a secondary response is typically faster and larger. The curves are illustrative."
+      }
+    ]
+  },
+  {
+    "subject": "pharmacology",
+    "slug": "elimination-kinetics",
+    "title": "First-order and zero-order elimination",
+    "summary": "Compare equal fractions with equal amounts on a concentration–time graph.",
+    "noteTopic": "General Pharmacology",
+    "reference": {
+      "title": "MSD Manual · Drug Metabolism",
+      "url": "https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacokinetics/drug-metabolism"
+    },
+    "steps": [
+      {
+        "title": "Start at the same concentration",
+        "description": "Both curves start at the same illustrative concentration. Vertical lines represent equal time intervals."
+      },
+      {
+        "title": "First-order elimination",
+        "description": "A constant fraction is eliminated in each interval. As concentration falls, the absolute amount eliminated decreases."
+      },
+      {
+        "title": "Zero-order elimination",
+        "description": "With a saturated process, the same amount is eliminated over each interval while saturation persists."
+      },
+      {
+        "title": "Compare the curves",
+        "description": "A constant fraction produces a curve. A constant amount produces a straight segment. Real drugs can switch patterns as concentration changes."
+      }
+    ]
+  },
+  {
+    "subject": "forensic-medicine",
+    "slug": "rigor-mortis",
+    "title": "Why rigor mortis stiffens muscle",
+    "summary": "Connect loss of ATP with persistent actin–myosin attachment after death.",
+    "noteTopic": "Postmortem Changes",
+    "reference": {
+      "title": "NCBI Bookshelf · Postmortem Changes",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK539741/"
+    },
+    "steps": [
+      {
+        "title": "Before ATP depletion",
+        "description": "During life, newly bound ATP allows myosin to detach from actin after a power stroke."
+      },
+      {
+        "title": "After death",
+        "description": "ATP production ceases and calcium handling fails. Actin–myosin attachments form as remaining ATP declines."
+      },
+      {
+        "title": "Persistent attachments",
+        "description": "Without enough ATP, myosin heads stay attached. This contributes to postmortem muscle stiffness."
+      },
+      {
+        "title": "Resolution",
+        "description": "As proteins break down later, the rigidity resolves. The illustration does not represent a fixed timeline."
+      }
+    ]
+  },
+  {
+    "subject": "medicine",
+    "slug": "cardiac-tamponade",
+    "title": "Why pericardial pressure limits filling",
+    "summary": "Compare an unconstrained heart with a chamber compressed by fluid in the pericardial space.",
+    "noteTopic": "Heart Failure, Tamponade",
+    "reference": {
+      "title": "StatPearls · Cardiac Tamponade",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK431090/"
+    },
+    "steps": [
+      {
+        "title": "Baseline",
+        "description": "The pericardium encloses the heart. The chambers expand during diastole."
+      },
+      {
+        "title": "Fluid accumulation",
+        "description": "Fluid builds up in the pericardial space. Its haemodynamic effect depends on the rate of accumulation and the available stretch."
+      },
+      {
+        "title": "Restricted expansion",
+        "description": "As pericardial pressure rises, filling can become impaired. Lower-pressure right-sided chambers are particularly vulnerable."
+      },
+      {
+        "title": "Reduced output",
+        "description": "Less filling can reduce stroke volume and cardiac output. An effusion can exist without these haemodynamic effects."
+      }
+    ]
+  },
+  {
+    "subject": "surgery",
+    "slug": "closed-loop-obstruction",
+    "title": "Closed-loop bowel obstruction",
+    "summary": "Compare one obstruction point with bowel trapped between two blockage points.",
+    "noteTopic": "Intestine, Colorectal",
+    "reference": {
+      "title": "Silva et al. · Closed Loop Obstruction",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24290342/"
+    },
+    "steps": [
+      {
+        "title": "Normal transit",
+        "description": "Bowel contents can progress along an open lumen."
+      },
+      {
+        "title": "One obstruction point",
+        "description": "Material accumulates upstream of a single blockage."
+      },
+      {
+        "title": "Closed loop",
+        "description": "Two points along the same segment are obstructed. The segment between them cannot decompress in either direction."
+      },
+      {
+        "title": "Distension and perfusion",
+        "description": "As the trapped loop distends, wall and mesenteric perfusion can become compromised. The drawing is schematic."
+      }
+    ]
+  },
+  {
+    "subject": "community-medicine",
+    "slug": "screening-threshold",
+    "title": "Screening thresholds and test accuracy",
+    "summary": "Move a threshold across overlapping test-result distributions and see the classification trade-off.",
+    "noteTopic": "Screening & Evaluation",
+    "reference": {
+      "title": "AUC-GUIDE · Setting Cut-off Scores",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13284882/"
+    },
+    "steps": [
+      {
+        "title": "Two distributions",
+        "description": "A continuous score has overlapping distributions in people with and without the condition."
+      },
+      {
+        "title": "Positive threshold",
+        "description": "In this example, results to the right of the threshold are called positive."
+      },
+      {
+        "title": "Lower threshold",
+        "description": "More affected people test positive, increasing sensitivity. More unaffected people test positive too, reducing specificity."
+      },
+      {
+        "title": "Higher threshold",
+        "description": "Fewer unaffected people test positive, increasing specificity. Some affected people now test negative, reducing sensitivity."
+      }
+    ]
+  },
+  {
+    "subject": "paediatrics",
+    "slug": "growth-chart-trends",
+    "title": "Growth charts and trends over time",
+    "summary": "Plot measurements against percentile curves and compare two illustrative growth trajectories.",
+    "noteTopic": "Growth & Short Stature",
+    "reference": {
+      "title": "CDC · What Are Clinical Growth Charts?",
+      "url": "https://www.cdc.gov/growth-chart-training/hcp/overview/what-are-clinical-growth-charts.html"
+    },
+    "steps": [
+      {
+        "title": "Read the chart",
+        "description": "A percentile describes where a measurement falls within the reference distribution for that age and sex."
+      },
+      {
+        "title": "Plot a single measurement",
+        "description": "One measurement gives a place on the chart. Check age and measurement technique before interpreting it."
+      },
+      {
+        "title": "Add follow-up measurements",
+        "description": "A series of measurements reveals the trajectory. Compare change over time with the reference curves."
+      },
+      {
+        "title": "Interpret in context",
+        "description": "Changes across percentile curves warrant context such as measurement accuracy and clinical history. This drawing uses synthetic data."
+      }
+    ]
+  },
+  {
+    "subject": "ophthalmology",
+    "slug": "optic-chiasm-fields",
+    "title": "Why chiasmal lesions affect both temporal fields",
+    "summary": "Trace nasal retinal fibres at the chiasm and identify which fields they carry.",
+    "noteTopic": "Neuro-Ophthalmology",
+    "reference": {
+      "title": "Glisson · Optic Chiasm and Retrochiasmal Visual Pathway Lesions",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10564022/"
+    },
+    "steps": [
+      {
+        "title": "Visual field maps",
+        "description": "Each eye receives light from both sides of its visual field. The temporal field projects onto the nasal retina."
+      },
+      {
+        "title": "Chiasmal crossing",
+        "description": "Nasal retinal fibres cross. Temporal retinal fibres remain on the same side."
+      },
+      {
+        "title": "A central chiasmal lesion",
+        "description": "A midline lesion can affect crossing fibres from both nasal hemiretinas."
+      },
+      {
+        "title": "Field loss",
+        "description": "This produces loss of the temporal visual field of both eyes, called bitemporal hemianopia."
+      }
+    ]
+  },
+  {
+    "subject": "ent",
+    "slug": "positional-vertigo-mechanism",
+    "title": "Why head motion can trigger positional vertigo",
+    "summary": "Follow displaced otoconia and see how their movement can stimulate a semicircular canal.",
+    "noteTopic": "Meniere's Disease & Vertigo",
+    "reference": {
+      "title": "Merck Manual · Benign Paroxysmal Positional Vertigo",
+      "url": "https://www.merckmanuals.com/professional/ear%2C-nose%2C-and-throat-disorders/inner-ear-disorders/benign-paroxysmal-positional-vertigo"
+    },
+    "steps": [
+      {
+        "title": "Normal sensing",
+        "description": "The semicircular canals detect angular acceleration through endolymph movement and cupula deflection."
+      },
+      {
+        "title": "Displaced particles",
+        "description": "In common canalithiasis, loose otoconia enter a canal, often the posterior canal."
+      },
+      {
+        "title": "Change in position",
+        "description": "As the head changes orientation relative to gravity, the particles move and displace endolymph."
+      },
+      {
+        "title": "Transient signal",
+        "description": "Temporary cupula deflection can trigger vertigo and nystagmus. The demonstration illustrates a mechanism and does not depict a treatment manoeuvre."
+      }
+    ]
+  },
+  {
+    "subject": "dermatology",
+    "slug": "psoriasis-epidermis",
+    "title": "How psoriatic scales build up",
+    "summary": "Compare normal epidermal turnover with a simplified cross-section of a psoriatic plaque.",
+    "noteTopic": "Psoriasis",
+    "reference": {
+      "title": "DermNet · Introduction to Dermatopathology",
+      "url": "https://dermnetnz.org/topics/introduction-to-dermatopathology"
+    },
+    "steps": [
+      {
+        "title": "Normal epidermis",
+        "description": "Keratinocytes move from the basal layer toward the surface and mature."
+      },
+      {
+        "title": "Epidermal thickening",
+        "description": "In psoriasis, increased turnover and abnormal differentiation help produce a thickened epidermis and prominent rete ridges."
+      },
+      {
+        "title": "Surface scale",
+        "description": "Retention of nuclei in the outer layer is called parakeratosis. Accumulation at the surface forms visible scale."
+      },
+      {
+        "title": "Compare the sections",
+        "description": "The diagram contrasts the broad appearance of normal skin and an established plaque. Histological appearances vary."
+      }
+    ]
+  },
+  {
+    "subject": "psychiatry",
+    "slug": "sleep-architecture",
+    "title": "Sleep stages across a night",
+    "summary": "Read a hypnogram and compare the timing of deep sleep and REM sleep.",
+    "noteTopic": "Basics & Psychopathology",
+    "reference": {
+      "title": "OpenStax · Regulation of Sleep",
+      "url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/15-3-regulation-of-sleep"
+    },
+    "steps": [
+      {
+        "title": "Sleep onset",
+        "description": "The hypnogram plots sleep state over time. Early non-REM sleep moves through lighter to deeper stages."
+      },
+      {
+        "title": "First cycles",
+        "description": "N3, or deep non-REM sleep, tends to be more prominent in the first part of the night."
+      },
+      {
+        "title": "REM periods",
+        "description": "REM recurs during the night and usually occupies longer periods in later cycles."
+      },
+      {
+        "title": "Night-to-night variation",
+        "description": "Sleep stage timing varies between people and nights. The drawing is an example and is not a sleep-study result."
+      }
+    ]
+  },
+  {
+    "subject": "anaesthesia",
+    "slug": "local-anaesthetic-block",
+    "title": "Local anaesthetics and nerve conduction",
+    "summary": "Compare sodium entry through an open channel with conduction when the channel is blocked.",
+    "noteTopic": "Local Anaesthetics",
+    "reference": {
+      "title": "Taylor and McLeod · Basic Pharmacology of Local Anaesthetics",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808030/"
+    },
+    "steps": [
+      {
+        "title": "Resting membrane",
+        "description": "Voltage-gated sodium channels sit in the axon membrane. At rest, most are closed and available to open."
+      },
+      {
+        "title": "Sodium entry",
+        "description": "Depolarisation opens sodium channels. Sodium entry helps drive an action potential and depolarise adjacent membrane."
+      },
+      {
+        "title": "Channel block",
+        "description": "Many local anaesthetics reach a binding site inside the sodium channel pore. They preferentially bind open or inactivated channels."
+      },
+      {
+        "title": "Interrupted propagation",
+        "description": "When enough channels are blocked, the inward sodium current is insufficient to carry the action potential through that region."
+      }
+    ]
+  },
+  {
+    "subject": "anatomy",
+    "slug": "ascending-spinal-tracts",
+    "title": "Where ascending sensory tracts cross",
+    "summary": "Follow fine touch and pain from one side of the body to the opposite thalamus.",
+    "noteTopic": "Spinal Cord: Tracts",
+    "reference": {
+      "title": "NCBI Bookshelf · Anterior White Commissure",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK546614/"
+    },
+    "steps": [
+      {
+        "title": "Sensory entry",
+        "description": "Both pathways shown begin at the same side of the spinal cord."
+      },
+      {
+        "title": "Pain and temperature",
+        "description": "Second-order anterolateral neurons cross through the anterior white commissure near the level of entry."
+      },
+      {
+        "title": "Fine touch and proprioception",
+        "description": "First-order dorsal column fibres ascend on the same side and synapse in the lower medulla. Second-order fibres cross there."
+      },
+      {
+        "title": "Compare the levels",
+        "description": "A one-sided spinal lesion can interrupt dorsal-column signals on the same side and anterolateral signals from the opposite side. The drawing omits tract branches and relay details."
+      }
+    ]
+  },
+  {
+    "subject": "physiology",
+    "slug": "ventricular-pressure-volume",
+    "title": "Left ventricular pressure–volume loop",
+    "summary": "Trace one heartbeat on the loop and see how valve opening and closure define each phase.",
+    "noteTopic": "Cardiac Cycle",
+    "reference": {
+      "title": "CV Physiology · Ventricular Pressure–Volume Relationship",
+      "url": "https://cvphysiology.com/cardiac-function/cf024"
+    },
+    "steps": [
+      {
+        "title": "Filling",
+        "description": "The mitral valve opens and blood enters the left ventricle. Volume increases at relatively low pressure."
+      },
+      {
+        "title": "Isovolumetric contraction",
+        "description": "The mitral valve closes. Pressure rises while both valves are closed and volume stays constant."
+      },
+      {
+        "title": "Ejection",
+        "description": "The aortic valve opens once ventricular pressure exceeds aortic pressure. Ventricular volume falls during ejection."
+      },
+      {
+        "title": "Isovolumetric relaxation",
+        "description": "The aortic valve closes. Pressure falls at constant volume until the mitral valve opens."
+      }
+    ]
+  },
+  {
+    "subject": "biochemistry",
+    "slug": "glycolysis-accounting",
+    "title": "Glycolysis and its ATP balance",
+    "summary": "Follow one six-carbon glucose through splitting and track where ATP is used and generated.",
+    "noteTopic": "Carbohydrate Metabolism",
+    "reference": {
+      "title": "OpenStax · Glycolysis",
+      "url": "https://openstax.org/books/biology-ap-courses/pages/7-2-glycolysis"
+    },
+    "steps": [
+      {
+        "title": "Energy investment",
+        "description": "Two ATP are consumed to prime one glucose molecule for cleavage."
+      },
+      {
+        "title": "Cleavage and isomerisation",
+        "description": "The six-carbon intermediate splits into two three-carbon molecules. Isomerisation yields two glyceraldehyde-3-phosphate molecules."
+      },
+      {
+        "title": "Energy payoff",
+        "description": "Each three-carbon branch produces two ATP and one NADH on the way to pyruvate."
+      },
+      {
+        "title": "Net balance",
+        "description": "One glucose yields two pyruvate, two NADH and two net ATP. The pathway produces four ATP and uses two."
+      }
+    ]
+  },
+  {
+    "subject": "pathology",
+    "slug": "oedema-filtration",
+    "title": "How raised venous pressure causes oedema",
+    "summary": "Compare capillary fluid filtration with lymphatic drainage when venous pressure rises.",
+    "noteTopic": "Haemodynamics",
+    "reference": {
+      "title": "OpenStax · Capillary Exchange",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-capillary-exchange"
+    },
+    "steps": [
+      {
+        "title": "Fluid exchange",
+        "description": "Fluid filters across the capillary wall. Lymphatic vessels return excess interstitial fluid to the circulation."
+      },
+      {
+        "title": "Venous pressure rises",
+        "description": "Higher downstream venous pressure can raise capillary hydrostatic pressure."
+      },
+      {
+        "title": "More filtration",
+        "description": "Increased outward filtration adds fluid to the interstitial space."
+      },
+      {
+        "title": "Oedema develops",
+        "description": "If the added fluid exceeds lymphatic drainage capacity, fluid accumulates in tissue."
+      }
+    ]
+  },
+  {
+    "subject": "microbiology",
+    "slug": "immunoglobulin-forms",
+    "title": "Antibody structure and classes",
+    "summary": "Compare the overall assemblies of IgG, secretory IgA and commonly secreted IgM.",
+    "noteTopic": "Immunology Basics",
+    "reference": {
+      "title": "OpenStax · The Adaptive Immune Response",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies"
+    },
+    "steps": [
+      {
+        "title": "One antibody unit",
+        "description": "The two tips of the Y contain antigen-binding sites. The stem helps determine effector functions."
+      },
+      {
+        "title": "IgG",
+        "description": "IgG circulates as a single antibody unit."
+      },
+      {
+        "title": "Secretory IgA",
+        "description": "At mucosal surfaces, secretory IgA is commonly a dimer. IgA in blood is mainly monomeric."
+      },
+      {
+        "title": "Secreted IgM",
+        "description": "Secreted IgM is commonly a pentamer. Membrane-bound IgM is a monomer."
+      }
+    ]
+  },
+  {
+    "subject": "pharmacology",
+    "slug": "autonomic-heart-rate",
+    "title": "Autonomic control of the sinoatrial node",
+    "summary": "Compare how sympathetic and vagal input shift the timing of pacemaker firing.",
+    "noteTopic": "ANS: Cholinergic",
+    "reference": {
+      "title": "OpenStax · Cardiac Physiology",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+    },
+    "steps": [
+      {
+        "title": "Baseline",
+        "description": "Sinoatrial pacemaker cells slowly depolarise between action potentials."
+      },
+      {
+        "title": "Sympathetic input",
+        "description": "Beta-1 adrenergic stimulation accelerates pacemaker depolarisation, so threshold is reached sooner."
+      },
+      {
+        "title": "Vagal input",
+        "description": "Muscarinic signalling slows pacemaker depolarisation and makes the maximum diastolic potential more negative."
+      },
+      {
+        "title": "Compare timing",
+        "description": "With stronger sympathetic input beats are closer together. Vagal input lengthens the interval. The traces are schematic."
+      }
+    ]
+  },
+  {
+    "subject": "forensic-medicine",
+    "slug": "postmortem-cooling",
+    "title": "Why postmortem cooling varies",
+    "summary": "Compare schematic cooling curves and see why a single temperature cannot pinpoint elapsed time.",
+    "noteTopic": "Postmortem Changes",
+    "reference": {
+      "title": "NCBI Bookshelf · Postmortem Changes",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK539741/"
+    },
+    "steps": [
+      {
+        "title": "Heat exchange",
+        "description": "After death, body temperature tends toward the temperature of the surroundings."
+      },
+      {
+        "title": "Different environments",
+        "description": "Cooler and warmer surroundings produce different curves. The example assumes a stable environment cooler than the body."
+      },
+      {
+        "title": "Different bodies",
+        "description": "Insulation, body size and heat transfer also affect the curve."
+      },
+      {
+        "title": "Interpretation",
+        "description": "The same measured temperature can occur under different histories. This schematic has no time-calibration or estimation scale."
+      }
+    ]
+  },
+  {
+    "subject": "medicine",
+    "slug": "acid-base-compensation",
+    "title": "Respiratory compensation in metabolic acidosis",
+    "summary": "Follow the bicarbonate disturbance and the change in carbon dioxide on an illustrative acid–base graph.",
+    "noteTopic": "Kidney Disease & Acid–Base",
+    "reference": {
+      "title": "MSD Manual · Acid–Base Regulation",
+      "url": "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation"
+    },
+    "steps": [
+      {
+        "title": "Normal relationship",
+        "description": "Blood pH depends in part on the ratio of bicarbonate to dissolved carbon dioxide."
+      },
+      {
+        "title": "Primary disturbance",
+        "description": "A fall in bicarbonate in primary metabolic acidosis lowers pH."
+      },
+      {
+        "title": "Respiratory response",
+        "description": "Increased ventilation lowers arterial carbon dioxide, bringing pH toward baseline."
+      },
+      {
+        "title": "Interpretation",
+        "description": "Compensation usually leaves some residual pH disturbance. Unexpected carbon dioxide can suggest a second primary process."
+      }
+    ]
+  },
+  {
+    "subject": "surgery",
+    "slug": "inguinal-hernia-paths",
+    "title": "Direct and indirect inguinal hernias",
+    "summary": "Use the inferior epigastric vessels to orient the two paths through the groin.",
+    "noteTopic": "Hernia & Abdominal Wall",
+    "reference": {
+      "title": "NCBI Bookshelf · Open Inguinal Hernia Repair, anatomy section",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459309/"
+    },
+    "steps": [
+      {
+        "title": "Landmark",
+        "description": "The inferior epigastric vessels separate the medial and lateral paths in this anterior schematic."
+      },
+      {
+        "title": "Indirect route",
+        "description": "An indirect hernia enters the deep inguinal ring lateral to the vessels and may follow the canal."
+      },
+      {
+        "title": "Direct route",
+        "description": "A direct hernia pushes through a weakness in the posterior wall medial to the vessels."
+      },
+      {
+        "title": "Comparison",
+        "description": "The site of entry relative to the vessels distinguishes the two paths on this diagram."
+      }
+    ]
+  },
+  {
+    "subject": "obstetrics-gynaecology",
+    "slug": "placental-location",
+    "title": "Placental location and the internal cervical os",
+    "summary": "Compare placental position on three static anatomical examples revealed in sequence.",
+    "noteTopic": "Antepartum Haemorrhage",
+    "reference": {
+      "title": "MSD Manual · Placenta Previa",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placenta-previa"
+    },
+    "steps": [
+      {
+        "title": "Find the landmark",
+        "description": "The internal os is the opening from the uterine cavity into the cervical canal."
+      },
+      {
+        "title": "Away from the os",
+        "description": "A placental edge well away from the opening leaves the os uncovered."
+      },
+      {
+        "title": "Low-lying placenta",
+        "description": "The edge is close to the opening but does not cover it."
+      },
+      {
+        "title": "Placenta previa",
+        "description": "Placental tissue covers some or all of the internal os. These diagrams are separate examples, not movement within one pregnancy."
+      }
+    ]
+  },
+  {
+    "subject": "community-medicine",
+    "slug": "cohort-case-control",
+    "title": "Cohort and case–control study directions",
+    "summary": "Follow the selection and comparison steps in two common observational study designs.",
+    "noteTopic": "Study Designs",
+    "reference": {
+      "title": "CDC · Epidemiology Glossary",
+      "url": "https://stacks.cdc.gov/view/cdc/186849/cdc_186849_DS1.pdf#page=67"
+    },
+    "steps": [
+      {
+        "title": "Cohort groups",
+        "description": "Start with people grouped by exposure status."
+      },
+      {
+        "title": "Cohort outcomes",
+        "description": "Compare outcome occurrence between exposed and unexposed groups. The records may be prospective or retrospective."
+      },
+      {
+        "title": "Case–control groups",
+        "description": "Start with people who have the outcome and a comparison group without it."
+      },
+      {
+        "title": "Prior exposure",
+        "description": "Compare prior exposure between cases and controls. The design often uses an odds ratio."
+      }
+    ]
+  },
+  {
+    "subject": "paediatrics",
+    "slug": "ventricular-septal-flow",
+    "title": "Blood flow across a ventricular septal defect",
+    "summary": "Follow the usual postnatal left-to-right shunt and see why pulmonary resistance matters.",
+    "noteTopic": "Heart & Airway Favourites",
+    "reference": {
+      "title": "MSD Manual · Ventricular Septal Defect",
+      "url": "https://www.msdmanuals.com/professional/pediatrics/congenital-cardiovascular-anomalies/ventricular-septal-defect-vsd"
+    },
+    "steps": [
+      {
+        "title": "Septal opening",
+        "description": "A ventricular septal defect connects the left and right ventricles."
+      },
+      {
+        "title": "Usual postnatal shunt",
+        "description": "When left ventricular pressure is higher, blood crosses into the right ventricle, chiefly during systole."
+      },
+      {
+        "title": "Pulmonary flow",
+        "description": "A substantial left-to-right shunt can increase pulmonary blood flow. Size and downstream resistances influence the amount."
+      },
+      {
+        "title": "Advanced pulmonary vascular disease",
+        "description": "If pulmonary vascular resistance becomes very high over time, shunting can reverse. This is a possible complication, not a universal course."
+      }
+    ]
+  },
+  {
+    "subject": "ophthalmology",
+    "slug": "aqueous-outflow",
+    "title": "How aqueous humour leaves the eye",
+    "summary": "Follow aqueous flow through the pupil, then compare resistance at the meshwork with a closed drainage angle.",
+    "noteTopic": "Glaucoma: Open-Angle",
+    "reference": {
+      "title": "National Eye Institute · Glaucoma, What You Should Know",
+      "url": "https://www.nei.nih.gov/sites/default/files/2023-02/WhatYouShouldKnow_Glaucoma.pdf#page=6"
+    },
+    "steps": [
+      {
+        "title": "Flow through the pupil",
+        "description": "The ciliary body produces aqueous humour behind the iris. It flows through the pupil to the anterior chamber."
+      },
+      {
+        "title": "Conventional outflow",
+        "description": "Aqueous humour reaches the trabecular meshwork at the drainage angle, then enters Schlemm’s canal."
+      },
+      {
+        "title": "Open-angle resistance",
+        "description": "The angle is open but resistance to outflow through the drainage pathway can rise."
+      },
+      {
+        "title": "Angle closure",
+        "description": "The iris obstructs access to the trabecular meshwork. The resulting flow restriction can raise intraocular pressure."
+      }
+    ]
+  },
+  {
+    "subject": "ent",
+    "slug": "vocal-fold-motion",
+    "title": "Vocal folds during breathing and phonation",
+    "summary": "Compare the opening between the folds in quiet inspiration and voicing.",
+    "noteTopic": "Larynx: Vocal Cord Palsy",
+    "reference": {
+      "title": "Zhang · Mechanics of Human Voice Production and Control",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5412481/"
+    },
+    "steps": [
+      {
+        "title": "View from above",
+        "description": "The space between the true vocal folds is the glottis."
+      },
+      {
+        "title": "Inspiration",
+        "description": "The folds abduct, widening the pathway for air."
+      },
+      {
+        "title": "Beginning phonation",
+        "description": "The folds move toward the midline. Airflow from below contributes to their vibration."
+      },
+      {
+        "title": "Voicing",
+        "description": "Repeated fold vibration makes sound. The movement is slowed and exaggerated here."
+      }
+    ]
+  },
+  {
+    "subject": "anaesthesia",
+    "slug": "physiological-dead-space",
+    "title": "Anatomical and alveolar dead space",
+    "summary": "Follow inspired gas through conducting airways and compare a perfused alveolus with an unperfused one.",
+    "noteTopic": "Anaesthesia Emergencies & Monitoring",
+    "reference": {
+      "title": "NCBI Bookshelf · Physiology, Lung Dead Space",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482501/"
+    },
+    "steps": [
+      {
+        "title": "Conducting airways",
+        "description": "Gas in the conducting airways does not reach the gas exchange surfaces. This contributes to anatomical dead space."
+      },
+      {
+        "title": "Perfused alveolus",
+        "description": "Ventilation and perfusion overlap at an alveolus that participates in exchange."
+      },
+      {
+        "title": "Alveolar dead space",
+        "description": "A ventilated alveolus with little or no perfusion contributes to alveolar dead space."
+      },
+      {
+        "title": "Physiological dead space",
+        "description": "Anatomical and alveolar dead space together make up physiological dead space."
+      }
+    ]
+  },
+  {
+    "subject": "orthopaedics",
+    "slug": "compartment-pressure",
+    "title": "Pressure and perfusion in a limb compartment",
+    "summary": "See how swelling in a confined space can compromise tissue perfusion.",
+    "noteTopic": "Fracture Complications & Nerve Injuries",
+    "reference": {
+      "title": "AAOS · Compartment Syndrome",
+      "url": "https://orthoinfo.aaos.org/en/diseases--conditions/compartment-syndrome/"
+    },
+    "steps": [
+      {
+        "title": "Fascial boundary",
+        "description": "Muscles, nerves and vessels share a space within comparatively unyielding fascia."
+      },
+      {
+        "title": "Swelling",
+        "description": "Added volume in a confined compartment raises tissue pressure."
+      },
+      {
+        "title": "Reduced perfusion",
+        "description": "The rising pressure can reduce the pressure gradient supplying tissue."
+      },
+      {
+        "title": "Ischaemia",
+        "description": "Persistent impairment can injure muscle and nerves. This is a schematic of the mechanism, not a diagnostic tool."
+      }
+    ]
+  },
+  {
+    "subject": "dermatology",
+    "slug": "comedone-formation",
+    "title": "How open and closed comedones form",
+    "summary": "Follow a follicular plug and compare its surface opening in two acne lesions.",
+    "noteTopic": "Acne, Hair & Nail Disorders",
+    "reference": {
+      "title": "DermNet · Acne",
+      "url": "https://dermnetnz.org/cme/follicular/acne"
+    },
+    "steps": [
+      {
+        "title": "Open follicle",
+        "description": "Sebum reaches the surface through the follicular opening."
+      },
+      {
+        "title": "Plug forms",
+        "description": "Keratin and sebum accumulate in the follicle."
+      },
+      {
+        "title": "Closed comedone",
+        "description": "A narrow opening leaves the plug beneath an intact surface."
+      },
+      {
+        "title": "Open comedone",
+        "description": "A dilated opening exposes a dark plug at the surface. The dark appearance is not due to dirt."
+      }
+    ]
+  },
+  {
+    "subject": "psychiatry",
+    "slug": "bipolar-mood-course",
+    "title": "Mood episodes over time in bipolar disorders",
+    "summary": "Compare two illustrative mood histories and relate episodes to the clinical distinction.",
+    "noteTopic": "Mania, Bipolar Disorder",
+    "reference": {
+      "title": "National Institute of Mental Health · Bipolar Disorder",
+      "url": "https://www.nimh.nih.gov/health/topics/bipolar-disorder"
+    },
+    "steps": [
+      {
+        "title": "Baseline periods",
+        "description": "Mood symptoms can occur in episodes separated by periods nearer a person’s baseline."
+      },
+      {
+        "title": "Mania",
+        "description": "A manic episode can meet the episode requirement for bipolar I. The schematic shows a marked change from baseline."
+      },
+      {
+        "title": "Hypomania and depression",
+        "description": "Bipolar II involves hypomania and major depressive episodes, with no history of mania."
+      },
+      {
+        "title": "Clinical context",
+        "description": "The curves are illustrations. Diagnosis considers episode duration, symptoms, impairment and other explanations."
+      }
+    ]
+  },
+  {
+    "subject": "radiology",
+    "slug": "chest-projection-magnification",
+    "title": "Why AP and PA chest projections look different",
+    "summary": "Trace X-ray rays and compare how distance from the detector changes the apparent heart size.",
+    "noteTopic": "Chest X-Ray",
+    "reference": {
+      "title": "Radiology Masterclass · AP and PA Chest X-rays",
+      "url": "https://www.radiologymasterclass.co.uk/gallery/chest/quality/chest-x-ray--ap"
+    },
+    "steps": [
+      {
+        "title": "Diverging rays",
+        "description": "An object casts a larger projection when it is farther from the detector."
+      },
+      {
+        "title": "PA projection",
+        "description": "In a standard PA chest view, the anterior heart lies closer to the detector."
+      },
+      {
+        "title": "AP projection",
+        "description": "In an AP view, the heart is farther from the detector, which increases apparent heart size."
+      },
+      {
+        "title": "Compare the silhouettes",
+        "description": "A larger cardiac silhouette on an AP image can reflect magnification. Confirm the projection before comparing sizes."
+      }
+    ]
+  }
+]

@@ -5,6 +5,9 @@ node_modules/
 .next/
 out/
 *.tsbuildinfo
+/public/bimg/
+/public/qimg/
+/public/simg/
 
 # Local environment files
 .env*.local

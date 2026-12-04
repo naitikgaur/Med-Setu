@@ -32,6 +32,7 @@ export default function QBankSubjectPage({ params }: { params: { subject: string
           <span aria-hidden> / </span>
           <span className="text-ink">{s.name}</span>
         </nav>
+        <Link href={`/animations/${s.slug}/`} className="mb-5 inline-flex rounded-lg border border-line bg-white px-4 py-2.5 text-sm font-semibold text-med-deep hover:bg-mist">Open {s.name} animations</Link>
         <SubjectPanel slug={s.slug} />
       </main>
       <SiteFooter />

@@ -8,7 +8,7 @@ import HeroVisual from '../components/HeroVisual';
 export const metadata: Metadata = {
   title: 'MedSetu — Complete FMGE Preparation for Medical Students',
   description:
-    'Free FMGE preparation by Naitik Library: previous-year papers as full mocks, 30 grand tests, 13,934 explained questions, short notes and 950 flashcards.',
+    'Prepare for FMGE with free mock tests, explained questions, short notes, flashcards and silent medical animations across 19 subjects.',
   alternates: { canonical: '/' },
 };
 
@@ -140,7 +140,7 @@ const FEATURES: { title: string; body: string; icon: React.ReactNode; cluster: n
   {
     title: '30 grand tests, one series',
     cluster: 0,
-    body: '9,000 questions across 30 tests of 300 — no repeats — in the official subject mix. Finish the series and you have covered the entire syllabus, topic by topic.',
+    body: '9,000 questions across 30 tests of 300 — no repeats — in the official subject mix. The tests span the topics in the question bank.',
     icon: (
       <>
         <path d="M4 20V10M10 20V4M16 20v-8M22 20H2" />
@@ -221,13 +221,13 @@ const MODES: { title: string; count: string; body: string; href: string; badge?:
   {
     title: 'PYP Tests',
     count: '12 papers · 3,600 questions',
-    body: 'Previous-year papers as full mock tests in the real exam window — two parts, the real clock, the real pass mark of 150.',
+    body: 'Recall-based FMGE papers as timed, two-part mock tests.',
     href: '/papers/',
   },
   {
     title: 'Test Series',
     count: '30 grand tests · 9,000 questions',
-    body: 'Grand tests in the official subject mix, every question with a learning point. Together they cover almost the entire syllabus.',
+    body: 'Full-length mocks organised by the FMGE subject blueprint. Each question includes a learning point.',
     href: '/tests/',
   },
   {
@@ -249,9 +249,15 @@ const MODES: { title: string; count: string; body: string; href: string; badge?:
     href: '/notes/',
   },
   {
+    title: 'Learn with Animations',
+    count: '19 subjects · visual lessons',
+    body: 'Follow mechanisms and moving structures step by step. Pause, replay or jump to a chapter.',
+    href: '/animations/',
+  },
+  {
     title: 'Flashcards',
     count: '19 subjects · 950 cards',
-    body: 'Flip, answer from memory, sort into “got it” and “still learning”, and shrink the pile round by round.',
+    body: 'Recall each answer, flip the card and set aside what you already know.',
     href: '/flashcards/',
   },
 ];
@@ -294,7 +300,7 @@ const HOME_FAQ: { q: string; a: string }[] = [
   },
   {
     q: 'What is the MedSetu Test Series?',
-    a: 'Thirty grand tests of 300 questions each, in the official NBEMS subject mix, built from the question bank and previous-year questions. No question repeats, every question carries a learning point, and together they touch all 697 bank topics — the whole syllabus.',
+    a: 'Thirty grand tests of 300 questions each, in the official NBEMS subject mix, built from the question bank and previous-year questions. Every question includes a learning point, and the series spans all 697 question-bank topics.',
   },
   {
     q: 'Do I need to create an account?',
@@ -352,42 +358,34 @@ export default function Home() {
       <AdSenseLoader />
 
       {/* ---------- Hero: deep teal band, the product shown, one CTA ---------- */}
-      <section id="content" className="hero-band text-white">
-        <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 pb-28 pt-14 sm:px-6 lg:grid-cols-[1.02fr_1fr] lg:pb-32 lg:pt-20">
-          <div className="rise-in">
-            <h1 className="text-display text-white">
-              The complete preparation platform for medical students.
+      <section id="content" className="hero-band overflow-x-clip text-white">
+        <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-4 pb-28 pt-14 sm:px-6 lg:grid-cols-[1.02fr_1fr] lg:pb-32 lg:pt-20">
+          <div className="rise-in min-w-0">
+            <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-display">
+              Free FMGE preparation
             </h1>
             <p className="mt-5 max-w-xl text-subtitle leading-relaxed text-white/85">
-              Everything an FMGE student needs, in one place and free: previous-year papers as full
-              mock tests, a 30-test grand series, a 13,934-question bank with explanations — and
-              short notes, mind maps and flashcards for all 19 subjects.
+              Practise with recall-based mock tests and explained questions. Revise all 19 subjects with short notes, flashcards, mind maps and silent animations.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Link
                 href="/start/"
                 className="rounded-full bg-white px-8 py-4 text-base font-bold text-med-deep shadow-lift transition hover:-translate-y-0.5 hover:bg-med-soft"
               >
-                Let&apos;s Start →
+                Start studying
               </Link>
               <Link
-                href="/notes/"
-                className="rounded-full border border-white/35 bg-white/10 px-7 py-4 text-base font-bold text-white backdrop-blur transition hover:bg-white/20"
+                href="/animations/"
+                className="rounded-full border border-white/35 bg-white/10 px-7 py-4 text-base font-bold text-white transition hover:bg-white/20"
               >
-                Revise with Short Notes
-              </Link>
-              <Link
-                href="/flashcards/"
-                className="rounded-full border border-white/35 bg-white/10 px-7 py-4 text-base font-bold text-white backdrop-blur transition hover:bg-white/20"
-              >
-                Try the flashcards
+                Learn with Animations
               </Link>
             </div>
             <p className="mt-4 text-sm text-white/70">
-              Free for every student · no sign-up · your name and answers never leave this tab
+              Free to use · no account required
             </p>
           </div>
-          <div className="rise-in" style={{ animationDelay: '140ms' }}><HeroVisual /></div>
+          <div className="rise-in min-w-0" style={{ animationDelay: '140ms' }}><HeroVisual /></div>
         </div>
       </section>
 
@@ -405,10 +403,7 @@ export default function Home() {
 
       {/* ---------- Four ways to practise ---------- */}
       <section className="mx-auto w-full max-w-6xl px-4 pt-14 sm:px-6 lg:pt-16">
-        <h2 className="text-h2 text-ink">Prepare every way that works</h2>
-        <p className="mt-2 max-w-3xl text-body2 leading-relaxed text-inksoft">
-          Learn it, revise it, recall it, then prove it under exam conditions.
-        </p>
+        <h2 className="text-h2 text-ink">Study tools</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {MODES.map((m) => (
             <Link
@@ -660,7 +655,7 @@ export default function Home() {
               href="/start/"
               className="mt-6 inline-block rounded-full bg-white px-9 py-4 text-base font-bold text-med-deep shadow-lift transition hover:-translate-y-0.5 hover:bg-med-soft"
             >
-              Let&apos;s Start →
+              Start studying
             </Link>
             <p className="mt-4 text-xs leading-relaxed text-white/70">{CREDIT_LINE}</p>
           </div>
